@@ -1,0 +1,2215 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-12T07:32:53.408Z",
+ "events": [
+  {
+   "slug": "2026-11-24-mon-unlock",
+   "date": "2026-11-24",
+   "title": "$MON unlock: ~16.61B tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "MON"
+   ],
+   "amount": "~16.61B MON",
+   "usdM": 207.74,
+   "tokens": 16610000000,
+   "tokensExact": false,
+   "coingeckoId": "monad",
+   "priceBeforeUnlock": 0.0115324,
+   "priceChart": "prices/2026-11-24-mon-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-11-28-binance-hosts-binance-blockchain-week-in-bangkok",
+   "date": "2026-11-28",
+   "title": "Binance hosts Binance Blockchain Week in Bangkok",
+   "type": "exchange",
+   "tickers": [],
+   "source": "https://x.com/binance/status/2124793338926633363",
+   "verified": true
+  },
+  {
+   "slug": "2026-11-30-china-cuts-minimum-stock-margin-requirement-from-100",
+   "date": "2026-11-30",
+   "title": "China cuts minimum stock margin requirement from 100% to 80%",
+   "type": "regulation",
+   "tickers": [],
+   "source": "https://x.com/Cointelegraph/status/2124601391381393820",
+   "verified": true
+  },
+  {
+   "slug": "2026-11-30-xmr-delisting-on-kucoin",
+   "date": "2026-11-30",
+   "title": "$XMR delisting on KuCoin",
+   "type": "delisting",
+   "impact": "medium",
+   "tickers": [
+    "XMR"
+   ],
+   "source": "https://x.com/Cointelegraph/status/2126186806957797588",
+   "verified": true
+  },
+  {
+   "slug": "2026-11-30-senate-ag-committee-votes-on-cftc-commissioner-nominees",
+   "date": "2026-11-30",
+   "title": "Senate Ag Committee votes on CFTC commissioner nominees",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://x.com/EleanorTerrett/status/2126772710550163459",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-binance-launches-hk-stock-etf-and-tokenized-bstocks",
+   "date": "2026-12-01",
+   "time": "01:00",
+   "title": "Binance launches HK stock, ETF and tokenized bStocks trading",
+   "type": "exchange",
+   "impact": "medium",
+   "tickers": [
+    "USDC"
+   ],
+   "source": "https://www.binance.com/en/blog/markets/822441993124249963",
+   "description": "Binance has expanded its stock trading services to include more than <strong>1,000 Hong Kong-listed stocks and ETFs</strong>, allowing eligible users to trade them directly through Binance using USDC.<br>Alongside the launch, Binance introduced <strong>HK bStocks</strong>, tokenized representations of selected Hong Kong-listed securities. These can be traded 24/7 on Binance Spot, starting from $5, and converted to corresponding underlying stock holdings at a 1:1 ratio.<br><br><strong>⚠️ Important:</strong> HK bStocks do not provide direct ownership of the underlying shares. Availability is restricted to eligible users in permitted jurisdictions.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-bybit-ceo-fireside-chat-at-blockchain-life-2026",
+   "date": "2026-12-01",
+   "time": "07:20",
+   "title": "Bybit CEO fireside chat at Blockchain Life 2026",
+   "type": "other",
+   "impact": "low",
+   "tickers": [],
+   "source": "https://x.com/Bybit_Official/status/2126949281470824546",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-senate-banking-committee-votes-on-sec-commissioner-nominees",
+   "date": "2026-12-01",
+   "time": "16:30",
+   "title": "Senate Banking Committee votes on SEC commissioner nominees",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://x.com/EleanorTerrett/status/2126772710550163459",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-chatt-messaging-app-beta-test-launch-on-icp",
+   "date": "2026-12-01",
+   "title": "ChatT messaging app beta test launch on ICP cloud engines",
+   "type": "upgrade",
+   "impact": "low",
+   "tickers": [
+    "ICP"
+   ],
+   "source": "https://x.com/Cointelegraph/status/2124931222048575525",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-moscow-exchange-crypto-trading-launch-with-22-vat",
+   "date": "2026-12-01",
+   "title": "Moscow Exchange crypto trading launch with 22% VAT on USDT",
+   "type": "exchange",
+   "impact": "medium",
+   "tickers": [
+    "USDT"
+   ],
+   "source": "https://x.com/Cointelegraph/status/2125298621725708339",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-hype-added-to-franklin-crypto-index-etf-and",
+   "date": "2026-12-01",
+   "title": "$HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index",
+   "type": "listing",
+   "impact": "medium",
+   "tickers": [
+    "HYPE"
+   ],
+   "source": "https://x.com/Cointelegraph/status/2125580433177879018",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-us-ism-manufacturing-pmi-and-october-jolts-job",
+   "date": "2026-12-01",
+   "title": "US: ISM Manufacturing PMI and October JOLTS Job Openings data release",
+   "type": "macro",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://x.com/Cointelegraph/status/2127304227412201838",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-russia-central-bank-crypto-freeze-for-non-residents",
+   "date": "2026-12-01",
+   "title": "Russia Central Bank crypto freeze for non-residents takes effect",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://x.com/Cointelegraph/status/2127384745101181211",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-eigen-unlock",
+   "date": "2026-12-01",
+   "title": "$EIGEN unlock: ~36.82M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "EIGEN"
+   ],
+   "amount": "~36.82M EIGEN",
+   "usdM": 3.84,
+   "tokens": 36820000,
+   "tokensExact": false,
+   "coingeckoId": "eigenlayer",
+   "priceBeforeUnlock": 0.103458,
+   "priceChart": "prices/2026-12-01-eigen-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-01-sui-unlock",
+   "date": "2026-12-01",
+   "title": "$SUI unlock: ~12.97M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SUI"
+   ],
+   "amount": "~12.97M SUI",
+   "usdM": 8.51,
+   "tokens": 12970000,
+   "tokensExact": false,
+   "coingeckoId": "sui",
+   "priceBeforeUnlock": 0.669782,
+   "priceChart": "prices/2026-12-01-sui-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-02-btc-shariah-compliant-spot-etf-debut-in-malaysia",
+   "date": "2026-12-02",
+   "title": "$BTC Shariah-compliant spot ETF debut in Malaysia",
+   "type": "etf",
+   "impact": "high",
+   "tickers": [
+    "BTC"
+   ],
+   "source": "https://www.bitgo.com/press/halogen-capital-launches-malaysias-first-shariah-compliant-spot-bitcoin-etf",
+   "description": "The <strong>Halogen Shariah Bitcoin ETF</strong> began trading on the Main Market of Bursa Malaysia on December 2, 2026, becoming Malaysia's first spot Bitcoin ETF and the world's first Shariah-compliant spot Bitcoin ETF.<br>Managed by Halogen Capital, the fund invests predominantly in physical Bitcoin and tracks the FTSE Bitcoin Index. Its Bitcoin holdings are held in institutional custody by BitGo. Investors can gain exposure to Bitcoin through regular brokerage accounts without directly managing cryptocurrency wallets or private keys.<br>The ETF is available in Malaysian ringgit and US dollar trading lines.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-02-btw-unlock",
+   "date": "2026-12-02",
+   "title": "$BTW unlock: ~102M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "BTW"
+   ],
+   "amount": "~102M BTW",
+   "usdM": 153.68,
+   "tokens": 101630000,
+   "tokensExact": false,
+   "coingeckoId": "bitway",
+   "priceBeforeUnlock": 2.32694,
+   "priceChart": "prices/2026-12-02-btw-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-02-ena-unlock",
+   "date": "2026-12-02",
+   "title": "$ENA unlock: ~40.63M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ENA"
+   ],
+   "amount": "~40.63M ENA",
+   "usdM": 4.29,
+   "tokens": 40625000,
+   "tokensExact": false,
+   "coingeckoId": "ethena",
+   "priceBeforeUnlock": 0.105351,
+   "priceChart": "prices/2026-12-02-ena-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-03-nvda-jensen-huang-testimony-before-u-s-senate",
+   "date": "2026-12-03",
+   "title": "$NVDA Jensen Huang testimony before U.S. Senate Banking Committee",
+   "type": "regulation",
+   "impact": "high",
+   "tickers": [
+    "NVDA"
+   ],
+   "source": "https://www.banking.senate.gov/hearings/protecting-americas-ai-advantage-oversight-of-us-export-controls",
+   "description": "NVIDIA CEO Jensen Huang testified before the US Senate Committee on Banking, Housing, and Urban Affairs on December 3, 2026, during a hearing titled \"Protecting America's AI Advantage: Oversight of U.S. Export Controls\".<br>The hearing focused on US export controls on advanced AI chips, potential diversion of NVIDIA semiconductors to China, national security risks and the company's compliance measures. Huang stated that NVIDIA had not knowingly sold restricted chips to customers suspected of diverting them to China and outlined additional measures to strengthen export control oversight.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-03-evaa-unlock",
+   "date": "2026-12-03",
+   "title": "$EVAA unlock: ~1.893M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "EVAA"
+   ],
+   "amount": "~1.893M EVAA",
+   "usdM": 22.47,
+   "tokens": 1893000,
+   "tokensExact": false,
+   "coingeckoId": "evaa-protocol",
+   "priceBeforeUnlock": 18.9213,
+   "priceChart": "prices/2026-12-03-evaa-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-03-icnt-unlock",
+   "date": "2026-12-03",
+   "title": "$ICNT unlock: ~19.47M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ICNT"
+   ],
+   "amount": "~19.47M ICNT",
+   "usdM": 6.65,
+   "tokens": 19470000,
+   "tokensExact": false,
+   "coingeckoId": "impossible-cloud-network-token",
+   "priceBeforeUnlock": 0.272034,
+   "priceChart": "prices/2026-12-03-icnt-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-04-us-jobs-report-nfp-nov",
+   "date": "2026-12-04",
+   "time": "13:30",
+   "title": "US jobs report / NFP (Nov)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2026-12-04-bluefin-perps-shutdown-on-sui",
+   "date": "2026-12-04",
+   "time": "21:00",
+   "title": "Bluefin Perps shutdown on Sui",
+   "type": "exchange",
+   "impact": "medium",
+   "tickers": [
+    "SUI"
+   ],
+   "source": "https://www.nitter.cf/bluefinapp",
+   "description": "Bluefin will discontinue its perpetual futures trading service on the Sui network on December 4, 2026, at 21:00 UTC. Users were asked to close all open positions before the shutdown. Withdrawals will remain available for a limited period after trading ends, although no final withdrawal deadline has been announced.<br>Bluefin plans to focus on expanding its spot trading platform, tokenization and real-world assets (RWAs). The infrastructure behind Bluefin Perps will remain available to the community and potential partners through the Bluefin Liquidity Network program.<br><br><strong>⚠️ Important:</strong> Bluefin Spot is not affected by this shutdown.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-04-pump-block0-fee-launch-pump-fun-introduces-anti",
+   "date": "2026-12-04",
+   "title": "$PUMP Block0 fee launch: Pump.fun introduces anti-bot fees and buybacks",
+   "type": "exchange",
+   "impact": "medium",
+   "tickers": [
+    "PUMP"
+   ],
+   "source": "https://pump.fun/docs/fees",
+   "description": "Pump.fun has launched its <strong>Block0 fee</strong> on December 4, 2026, introducing an additional 1% charge on buys and sells executed in the same Solana block as a token's creation. The measure targets sniping and bundling by bots and coordinated wallets during new token launches.<br>Half of the collected fees will fund automated PUMP token buybacks and burns, while the remaining half will support ecosystem initiatives, including platform development and community programs.<br><br><strong>⚠️ Important:</strong> The creator wallet designated during token launch is exempt. The initial 1% rate is expected to increase gradually based on observed market behavior. The fee does not apply to trades in subsequent blocks.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-04-us-november-jobs-report-nonfarm-payrolls-release",
+   "date": "2026-12-04",
+   "title": "US: November Jobs Report (Nonfarm Payrolls) release",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "source": "https://www.bls.gov/news.release/empsit.nr0.htm",
+   "description": "The US Bureau of Labor Statistics (BLS) released the November 2026 Employment Situation report on December 4, 2026. Nonfarm payroll employment was essentially unchanged, declining by 6,000 jobs, while the unemployment rate remained relatively stable at 4.0%.<br>Average hourly earnings increased by 0.2% month over month and 3.0% year over year. Employment figures for September and October were revised down by a combined 78,000 jobs.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-04-mmt-unlock",
+   "date": "2026-12-04",
+   "title": "$MMT unlock: ~4.93M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "MMT"
+   ],
+   "amount": "~4.93M MMT",
+   "usdM": 0.68,
+   "tokens": 4930000,
+   "tokensExact": false,
+   "coingeckoId": "momentum-3",
+   "priceBeforeUnlock": 0.105382,
+   "priceChart": "prices/2026-12-04-mmt-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-05-ena-unlock",
+   "date": "2026-12-05",
+   "title": "$ENA unlock: 93.75M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ENA"
+   ],
+   "source": "https://docs.ethena.fi/overview/ena/tokenomics",
+   "amount": "93.75M ENA",
+   "usdM": 9.33,
+   "tokens": 93750000,
+   "tokensExact": true,
+   "coingeckoId": "ethena",
+   "breakdown": [
+    {
+     "allocation": "Core Contributors",
+     "tokens": 93750000
+    }
+   ],
+   "priceBeforeUnlock": 0.0850286,
+   "priceChart": "prices/2026-12-05-ena-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-06-gram-unlock",
+   "date": "2026-12-06",
+   "title": "$GRAM unlock: 36.59M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "GRAM"
+   ],
+   "source": "https://tonviewer.com/EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2",
+   "amount": "36.59M GRAM",
+   "usdM": 35.53,
+   "tokens": 36593858,
+   "tokensExact": true,
+   "coingeckoId": "the-open-network",
+   "breakdown": [
+    {
+     "allocation": "TON Believers Fund",
+     "tokens": 36593858
+    }
+   ],
+   "priceBeforeUnlock": 0.773122,
+   "priceChart": "prices/2026-12-06-gram-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-06-hype-unlock",
+   "date": "2026-12-06",
+   "title": "$HYPE unlock: 60,000 tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "HYPE"
+   ],
+   "amount": "60K HYPE",
+   "usdM": 3.95,
+   "tokens": 60000,
+   "tokensExact": true,
+   "coingeckoId": "hyperliquid",
+   "breakdown": [
+    {
+     "allocation": "Core Contributors",
+     "tokens": 60000
+    }
+   ],
+   "priceBeforeUnlock": 58.83,
+   "priceChart": "prices/2026-12-06-hype-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-07-kgen-unlock",
+   "date": "2026-12-07",
+   "title": "$KGEN unlock: ~4.583M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "KGEN"
+   ],
+   "source": "https://kgen.gitbook.io/kgen/tokenomics/usdkgen/usdkgen-allocation-and-unlock-schedule",
+   "amount": "~4.583M KGEN",
+   "usdM": 0.3,
+   "tokens": 4583333,
+   "tokensExact": false,
+   "coingeckoId": "kgen",
+   "breakdown": [
+    {
+     "allocation": "Community",
+     "tokens": 3000000
+    },
+    {
+     "allocation": "Treasury",
+     "tokens": 1583333
+    }
+   ],
+   "priceBeforeUnlock": 0.0629521,
+   "priceChart": "prices/2026-12-07-kgen-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-08-spcx-shares-eligible",
+   "date": "2026-12-08",
+   "title": "797.6M SpaceX  shares eligible (~$100B)",
+   "type": "other",
+   "impact": "high",
+   "tickers": [
+    "SPCX"
+   ],
+   "source": "https://www.nasdaq.com/articles/how-size-spacexs-lockup-expiry-dec-8",
+   "description": "Up to <strong>797.6 million SpaceX (SPCX) shares</strong> will become eligible for sale after the close of trading on December 8, 2026, marking the expiration of the company's standard 180-day IPO lock-up period.<br>The shares represent approximately $100-110 billion in market value, depending on the stock price. However, eligibility to sell does not mean shareholders will immediately sell their shares.<br><br><strong>⚠️ Important:</strong> This is the final release under the standard lock-up schedule. Elon Musk's shares and certain other major holdings remain restricted until 2027.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-08-eth-post-quantum-devnet-2-launch-with-65",
+   "date": "2026-12-08",
+   "title": "$ETH post-quantum devnet-2 launch with 65,536 validators",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [
+    "ETH"
+   ],
+   "source": "https://notes.ethereum.org/@ethpandaops/pq-devnet-2",
+   "description": "Ethereum developers are targeting December 8, 2026, for the launch of pq-devnet-2, the network's second post-quantum development testnet. The test network is designed to run 65,536 validators across 182 nodes, using quantum-resistant leanXMSS signatures from genesis.<br>The test will measure consensus performance and identify bottlenecks under different validator committee configurations. It also introduces mnemonic-based key derivation under ERC-8517 and a new keystore format under ERC-8519.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-08-sxt-unlock",
+   "date": "2026-12-08",
+   "title": "$SXT unlock: ~81.71M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SXT"
+   ],
+   "source": "https://www.spaceandtime.io/blog/introducing-the-space-and-time-sxt-token",
+   "amount": "~81.71M SXT",
+   "usdM": 0.57,
+   "tokens": 81714457,
+   "tokensExact": false,
+   "coingeckoId": "space-and-time",
+   "breakdown": [
+    {
+     "allocation": "Investors",
+     "tokens": 30584097
+    },
+    {
+     "allocation": "Team",
+     "tokens": 26494000
+    },
+    {
+     "allocation": "Ecosystem Development",
+     "tokens": 24636360
+    }
+   ],
+   "priceBeforeUnlock": 0.00680386,
+   "priceChart": "prices/2026-12-08-sxt-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-09-fomc-rate-decision-projections-dot-plot",
+   "date": "2026-12-09",
+   "time": "19:00",
+   "title": "FOMC rate decision + projections (dot plot)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2026-12-09-avgo-earnings-and-nvda-delayed-10-q-filing",
+   "date": "2026-12-09",
+   "time": "22:30",
+   "title": "$AVGO earnings and $NVDA delayed 10-Q filing due",
+   "type": "macro",
+   "impact": "medium",
+   "tickers": [
+    "AVGO",
+    "NVDA"
+   ],
+   "source": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announce-fourth-quarter-and-fiscal-year-2026",
+   "description": "Two major corporate events are scheduled for December 9, 2026.<br><br><strong>$AVGO - Broadcom Earnings:</strong> Broadcom will report its fourth-quarter and full fiscal year 2026 financial results after the US market close. Management will discuss earnings and its business outlook during a conference call scheduled for 5:00 PM ET.<br><strong>$NVDA - Delayed SEC Filing:</strong> NVIDIA faces the extended deadline to submit its delayed Form 10-Q for the quarter ended October 25, 2026. The company filed a notification of late filing with the SEC on December 4, citing an ongoing independent investigation, reviews of internal financial controls and additional regulatory and accounting matters.<br><br><strong>⚠️ Important:</strong> NVIDIA's December 9 deadline is the five-calendar-day extension under SEC Rule 12b-25. The company stated that it intends to file within this extension period.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-09-abu-dhabi-securities-exchange-lists-grayscale-bitcoin-and",
+   "date": "2026-12-09",
+   "title": "Abu Dhabi Securities Exchange lists Grayscale Bitcoin and Ether ETFs",
+   "type": "listing",
+   "impact": "medium",
+   "tickers": [
+    "BTC",
+    "ETH"
+   ],
+   "source": "https://apigateway.adx.ae/adx/cdn/1.0/content/download/6218687",
+   "description": "The Abu Dhabi Securities Exchange (ADX) will list two Grayscale cryptocurrency ETFs on December 9, 2026: the Grayscale Bitcoin Trust ETF (GBTC) and the Grayscale Ethereum Staking ETF (ETHE). Both funds are already listed on NYSE Arca and will become available to investors through the Abu Dhabi market.<br>The cross-listing will allow UAE investors to trade these products through local brokers during ADX trading hours and in the local market.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-09-zeta-migrates-from-zetachain-l1-to-solana",
+   "date": "2026-12-09",
+   "title": "$ZETA migrates from ZetaChain L1 to Solana",
+   "type": "upgrade",
+   "impact": "high",
+   "tickers": [
+    "ZETA",
+    "SOL"
+   ],
+   "source": "https://www.zetachain.com/blog/zeta-moves-to-solana-dec-9",
+   "description": "ZetaChain is scheduled to migrate its native ZETA token from its Layer 1 blockchain to Solana on December 9, 2026. The ZetaChain network will halt at block height 20,755,000, and ZETA will become a native SPL token on Solana at a 1:1 conversion ratio.<br>Holders can claim their tokens through the official ZetaHub migration portal starting December 9. Staked, delegated and unbonding balances, including unclaimed staking rewards, will be included in the snapshot. Exchange-held balances will be handled by individual exchanges.<br><br><strong>⚠️ Important:</strong> The migration is one-way. ZETA on Ethereum (ERC-20) is not affected. The ZetaChain Layer 1 will not restart after the shutdown.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-09-wet-unlock",
+   "date": "2026-12-09",
+   "title": "$WET unlock: 193M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "WET"
+   ],
+   "source": "https://www.humidifi.xyz/tokenomics",
+   "amount": "193M WET",
+   "usdM": 6.79,
+   "tokens": 192500000,
+   "tokensExact": true,
+   "coingeckoId": "humidifi",
+   "breakdown": [
+    {
+     "allocation": "Foundation",
+     "tokens": 80000000
+    },
+    {
+     "allocation": "Ecosystem",
+     "tokens": 50000000
+    },
+    {
+     "allocation": "Labs",
+     "tokens": 62500000
+    }
+   ],
+   "priceBeforeUnlock": 0.0304661,
+   "priceChart": "prices/2026-12-09-wet-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-10-us-cpi-nov",
+   "date": "2026-12-10",
+   "time": "13:30",
+   "title": "US CPI (Nov)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2026-12-10-us-house-homeland-security-subcommittee-hearing-on-frontier",
+   "date": "2026-12-10",
+   "title": "US House Homeland Security subcommittee hearing on frontier AI and cryptography",
+   "type": "regulation",
+   "impact": "low",
+   "tickers": [],
+   "source": "https://homeland.house.gov/2026/12/03/media-advisory-ogles-announces-hearing-to-assess-us-resilience-against-ai-threats-encryption-risks-and-major-it-failures/",
+   "description": "The US House Homeland Security Subcommittee on Cybersecurity and Infrastructure Protection will hold a hearing on December 10, 2026, titled \"Not If, But When: Frontier AI, Encryption Risks, and America's Readiness for a Major Incident.\"<br>Lawmakers will examine cybersecurity threats posed by advanced AI, risks to encryption systems, and the resilience of critical infrastructure, including power grids, water utilities, pipelines and data centers. The hearing will also assess the government's and private sector's ability to prepare for, respond to and recover from major cyber incidents and technology disruptions.<br><br>Witnesses include representatives from Dragos, Armadin, the Operational Technology Cybersecurity Coalition and the AI Now Institute. The hearing is scheduled for 10:00 AM ET and will be open to the public.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-10-us-releases-november-cpi-inflation-data",
+   "date": "2026-12-10",
+   "title": "US releases November CPI inflation data",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "source": "https://www.bls.gov/schedule/news_release/cpi.htm",
+   "description": "The US Bureau of Labor Statistics (BLS) will release the November 2026 Consumer Price Index (CPI) report on December 10, 2026, at 8:30 AM ET.<br>The report will provide updated inflation figures, including headline CPI and core CPI, which excludes food and energy prices.<br><br>Markets will monitor the data for signals about inflation trends and potential implications for Federal Reserve monetary policy.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-10-nvda-ceo-jensen-huang-testifies-before-us-house",
+   "date": "2026-12-10",
+   "title": "$NVDA CEO Jensen Huang testifies before US House Intelligence Committee",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [
+    "NVDA"
+   ],
+   "source": "https://intelligence.house.gov/2026/12/04/nvidias-jensen-huang-set-to-appear-for-classified-hearing-before-house-intel-committee-on-december-10/",
+   "description": "NVIDIA CEO Jensen Huang is scheduled to testify before the US House Permanent Select Committee on Intelligence on December 10, 2026, in a closed-door classified hearing.<br>The discussion will focus on NVIDIA's security protocols against foreign espionage, potential diversion of advanced AI chips to China, US export controls and the role of the Intelligence Community in protecting critical semiconductor technology.<br><br><strong>ℹ️ Note:</strong> Unlike his previous public testimony before the Senate Banking Committee, this hearing will take place in a classified setting and will not be open to the public.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-10-blackrock-grayscale-and-others-participate-in-longitude-tokenization",
+   "date": "2026-12-10",
+   "title": "$BLACKROCK, $GRAYSCALE and others participate in LONGITUDE tokenization event",
+   "type": "other",
+   "impact": "low",
+   "tickers": [
+    "BTC"
+   ],
+   "source": "https://cointelegraph-longitude.com/",
+   "description": "Cointelegraph will host the 11th edition of its LONGITUDE event in Abu Dhabi on December 10, 2026, bringing together leaders from traditional finance and the digital asset industry.<br>A dedicated panel will explore the infrastructure behind tokenized financial markets, featuring representatives from BlackRock, Grayscale, UBS and Bloq. The discussion will be moderated by CNN's Paula Naoufal.<br><br>The event will focus on institutional adoption of blockchain technology, tokenization and the development of financial market infrastructure.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-10-baby-unlock",
+   "date": "2026-12-10",
+   "title": "$BABY unlock: ~136M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "BABY"
+   ],
+   "amount": "~136M BABY",
+   "usdM": 0.65,
+   "tokens": 136000000,
+   "tokensExact": false,
+   "coingeckoId": "babylon",
+   "priceBeforeUnlock": 0.00512103,
+   "priceChart": "prices/2026-12-10-baby-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-11-stake-stops-new-us-signups-amid-wind-down",
+   "date": "2026-12-11",
+   "title": "Stake stops new US signups amid wind-down of US operations",
+   "type": "regulation",
+   "impact": "low",
+   "tickers": [],
+   "source": "https://www.bloomberg.com/news/articles/2026-12-08/crypto-casino-stake-winds-down-us-operations-amid-scrutiny",
+   "description": "Stake.us will stop accepting new user registrations across the United States on December 11, 2026, and end its partnerships with US-based influencers.<br>The decision comes amid increasing regulatory scrutiny and lawsuits in multiple states challenging the legality of Stake's sweepstakes-based online casino model. The company cited a shrinking US social casino market, saying it plans to focus its resources elsewhere.<br><br><strong>⚠️ Important:</strong> This is not a confirmed full shutdown of Stake.us. Existing users can continue accessing the platform in eligible states for now, and no final closure date has been announced.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-11-apt-unlock",
+   "date": "2026-12-11",
+   "title": "$APT unlock: ~4.54M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "APT"
+   ],
+   "amount": "~4.54M APT",
+   "usdM": 1.52,
+   "tokens": 4540000,
+   "tokensExact": false,
+   "coingeckoId": "aptos",
+   "priceBeforeUnlock": 0.343022,
+   "priceChart": "prices/2026-12-11-apt-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-12-us-congress-federal-government-funding-deadline",
+   "date": "2026-12-12",
+   "title": "US Federal Government Shutdown Deadline",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "source": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story",
+   "description": "The US federal government's temporary funding is scheduled to expire at midnight on December 11, 2026, potentially triggering a government shutdown on December 12 if Congress and the President fail to approve an extension.<br>The House has passed a continuing resolution that would fund the government through March 19, 2027. The Senate must approve the measure before it can be sent to the President for signature.<br><br>A funding lapse could temporarily suspend non-essential federal government operations, furlough federal employees and delay public services. Essential services would continue operating under shutdown procedures.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-12-m-unlock",
+   "date": "2026-12-12",
+   "title": "$M unlock: ~56.11M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "M"
+   ],
+   "amount": "~56.11M M",
+   "usdM": 29.71,
+   "tokens": 56110000,
+   "tokensExact": false,
+   "coingeckoId": "memecore",
+   "priceChart": "prices/2026-12-12-m-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-12-ub-unlock",
+   "date": "2026-12-12",
+   "title": "$UB unlock: ~313M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "UB"
+   ],
+   "amount": "~313M UB",
+   "usdM": 23.04,
+   "tokens": 312500000,
+   "tokensExact": false,
+   "coingeckoId": "unibase",
+   "priceChart": "prices/2026-12-12-ub-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-13-cheel-unlock",
+   "date": "2026-12-13",
+   "title": "$CHEEL unlock: ~6.416M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "CHEEL"
+   ],
+   "amount": "~6.416M CHEEL",
+   "usdM": 0.88,
+   "tokens": 6416000,
+   "tokensExact": false,
+   "coingeckoId": "cheelee",
+   "priceChart": "prices/2026-12-13-cheel-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-14-nyc-council-holds-hearing-on-prediction-market-bills",
+   "date": "2026-12-14",
+   "title": "NYC Council holds hearing on prediction market bills",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://council.nyc.gov/press/2026/12/07/3412/",
+   "description": "The New York City Council will hold a joint oversight hearing on December 14, 2026, to examine prediction market platforms and consider three proposed bills addressing their marketing practices and potential consumer harms.<br>The proposals include mandatory financial risk disclosures in advertisements promoting prediction market trades, a study of the effects of prediction market trading across demographic groups, and a three-year public education campaign on trading addiction and related risks.<br><br>Executives from Kalshi, Polymarket, Coinbase, Gemini Titan and Novig have been invited to testify. The hearing will also review the Council's investigation into platform advertising practices and trading outcomes among New York City users.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-14-new-york-city-council-hearing-on-prediction-market",
+   "date": "2026-12-14",
+   "title": "New York City Council hearing on prediction market marketing practices",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://council.nyc.gov/press/2026/12/09/3416/",
+   "description": "The New York City Council will hold a joint oversight hearing on December 14, 2026, examining the marketing practices of prediction market platforms, including Kalshi and Polymarket.<br>Lawmakers will review proposed legislation requiring financial risk disclosures in advertisements promoting trades related to sports, popular culture and elections. The hearing will also consider measures to study the financial and social effects of prediction market trading and launch a three-year public education campaign addressing addiction risks.<br><br>Executives from Kalshi, Polymarket, Coinbase, Novig and Gemini Titan have agreed to testify under oath. The hearing will also examine the Council's investigation into platform advertising practices and their impact on New York City residents.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-14-pieverse-unlock",
+   "date": "2026-12-14",
+   "title": "$PIEVERSE unlock: ~36.19M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "PIEVERSE"
+   ],
+   "amount": "~36.19M PIEVERSE",
+   "usdM": 172.62,
+   "tokens": 36188000,
+   "tokensExact": false,
+   "coingeckoId": "pieverse",
+   "priceChart": "prices/2026-12-14-pieverse-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-ant-shares-eligible",
+   "date": "2026-12-15",
+   "title": "Up to 303M Anthropic shares eligible (~$25B)",
+   "type": "other",
+   "impact": "high",
+   "tickers": [
+    "ANT"
+   ],
+   "source": "https://www.stockcar.app/insights/anthropic-lockup-schedule",
+   "description": "Up to <strong>303 million Anthropic (ANT) shares</strong> will become eligible for sale on December 15, 2026, following the expiration of the next scheduled lock-up restriction after the company's IPO.<br>The release includes up to 174 million Class A shares and 129 million Class N shares, representing an estimated market value of approximately $25 billion.<br><br><br><strong>⚠️ Important:</strong> Eligibility to sell does not mean shareholders will immediately sell their shares. The release is part of Anthropic's staged lock-up expiration schedule.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-eth-glamsterdam-testnet-upgrade-launch",
+   "date": "2026-12-15",
+   "title": "$ETH Glamsterdam testnet upgrade launch",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [
+    "ETH"
+   ],
+   "source": "https://blog.ethereum.org/2026/12/01/glamsterdam-hoodi-reschedule",
+   "description": "Ethereum is scheduled to activate the <strong>Glamsterdam upgrade on the Hoodi testnet</strong> on December 15, 2026, at 19:12:24 UTC (epoch 143,616). The upgrade introduces enshrined Proposer-Builder Separation (ePBS), Block-Level Access Lists (BALs), and changes to gas pricing to improve Ethereum Layer 1 scalability and execution efficiency.<br>Hoodi's gas limit will also increase to 200 million at activation.<br><br><strong>ℹ️ Note:</strong> This is a testnet upgrade. The Ethereum mainnet activation date has not yet been announced.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-cftc-roundtable-on-24-7-derivatives-trading-and",
+   "date": "2026-12-15",
+   "title": "CFTC roundtable on 24/7 derivatives trading and tokenization with Coinbase",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://www.cftc.gov/PressRoom/PressReleases/9327-26",
+   "description": "The US Commodity Futures Trading Commission (CFTC) will host an industry roundtable on December 15, 2026, to discuss the possibility of moving derivatives markets to 24/7 trading.<br>The discussion will cover three main areas: asset classes suitable for continuous trading, risk management and 24/7 clearing, and market structure requirements. Participants will also examine how tokenization, stablecoins, and blockchain technology could improve access to collateral and enable continuous settlement.<br><strong>Coinbase</strong> will participate in the market structure session, represented by Liz Martin, Head of Coinbase Institutional Product. Other participants include CME Group, Goldman Sachs, Circle, Robinhood, and Intercontinental Exchange.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-s-burn-sonic-burns-91-7m-s-from",
+   "date": "2026-12-15",
+   "title": "$S burn: Sonic burns 91.7M S from undistributed airdrop allocation",
+   "type": "other",
+   "impact": "medium",
+   "tickers": [
+    "S"
+   ],
+   "source": "https://www.soniclabs.com/blog/s-supply-statement",
+   "description": "Sonic Labs has scheduled the burn of <strong>91.7 million S tokens</strong> from its remaining undistributed airdrop allocation for December 15, 2026.<br>The burn will permanently remove these tokens from the total supply, reducing it by approximately 2%. This is part of Sonic's broader tokenomics changes aimed at reducing supply and limiting future issuance.<br><br><strong>ℹ️ Note:</strong> This is a planned burn. Validator rewards will continue to be minted under the protocol's existing reward mechanism.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-stg-migration-deadline-to-convert-to-zro",
+   "date": "2026-12-15",
+   "title": "$STG migration deadline to convert to $ZRO",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [
+    "STG",
+    "ZRO"
+   ],
+   "source": "https://www.layerzerolabs.org/blog/ecosystem-update-september-2026",
+   "description": "LayerZero has set December 15, 2026, as the final deadline for converting Stargate Finance (STG) tokens into LayerZero (ZRO). The conversion is available at a fixed ratio of 1 STG = 0.08634 ZRO.<br><br><strong>⚠️ Important:</strong> After the deadline, the official STG-to-ZRO conversion service will no longer be supported. STG holders should complete the migration before December 15, 2026.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-abstract-layer-2-network-ceases-operations-and-shuts",
+   "date": "2026-12-15",
+   "title": "Abstract layer-2 network ceases operations and shuts down",
+   "type": "other",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://x.com/AbstractChain/status/2107554632675340420",
+   "description": "Abstract, the Ethereum Layer-2 network developed by Igloo Inc., the parent company of Pudgy Penguins, will cease operations on December 15, 2026.<br>The shutdown follows a decision by Igloo to discontinue funding the network after spending tens of millions of dollars. The team cited stagnant growth, limited DeFi activity, insufficient liquidity and weak institutional adoption as reasons why operating a consumer-focused blockchain was no longer sustainable as a standalone business.<br>Igloo will redirect its resources toward Pudgy Penguins, Pudgy NFTs and the PENGU ecosystem.<br><br><strong>⚠️ Important:</strong> Users must migrate their assets off Abstract before December 15. Funds remaining on the network after the shutdown may become inaccessible. Migration is available through the official Abstract Migration Hub or native bridge.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-conx-unlock",
+   "date": "2026-12-15",
+   "title": "$CONX unlock: ~1.322M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "CONX"
+   ],
+   "amount": "~1.322M CONX",
+   "usdM": 5.12,
+   "tokens": 1322000,
+   "tokensExact": false,
+   "coingeckoId": "connex",
+   "priceChart": "prices/2026-12-15-conx-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-sei-unlock",
+   "date": "2026-12-15",
+   "title": "$SEI unlock: ~55.55M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SEI"
+   ],
+   "amount": "~55.55M SEI",
+   "usdM": 1.63,
+   "tokens": 55550000,
+   "tokensExact": false,
+   "coingeckoId": "sei-network",
+   "priceChart": "prices/2026-12-15-sei-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-15-strk-unlock",
+   "date": "2026-12-15",
+   "title": "$STRK unlock: ~127M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "STRK"
+   ],
+   "amount": "~127M STRK",
+   "usdM": 5.07,
+   "tokens": 127000000,
+   "tokensExact": false,
+   "coingeckoId": "starknet",
+   "priceChart": "prices/2026-12-15-strk-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-16-arb-unlock",
+   "date": "2026-12-16",
+   "title": "$ARB unlock: ~92.64M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ARB"
+   ],
+   "amount": "~92.64M ARB",
+   "usdM": 9.29,
+   "tokens": 92645000,
+   "tokensExact": false,
+   "coingeckoId": "arbitrum",
+   "priceChart": "prices/2026-12-16-arb-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-16-cro-unlock",
+   "date": "2026-12-16",
+   "title": "$CRO unlock: ~1.167B tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "CRO"
+   ],
+   "amount": "~1.167B CRO",
+   "usdM": 39.83,
+   "tokens": 1166600000,
+   "tokensExact": false,
+   "coingeckoId": "crypto-com-chain",
+   "priceChart": "prices/2026-12-16-cro-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-17-era-unlock",
+   "date": "2026-12-17",
+   "title": "$ERA unlock: ~23.47M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "ERA"
+   ],
+   "amount": "~23.47M ERA",
+   "usdM": 1.07,
+   "tokens": 23470000,
+   "tokensExact": false,
+   "coingeckoId": "caldera",
+   "priceChart": "prices/2026-12-17-era-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-17-o-unlock",
+   "date": "2026-12-17",
+   "title": "$O unlock: ~2.5M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "O"
+   ],
+   "amount": "~2.5M O",
+   "usdM": 1.82,
+   "tokens": 2500000,
+   "tokensExact": false,
+   "coingeckoId": "o1-exchange",
+   "priceChart": "prices/2026-12-17-o-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-17-zk-unlock",
+   "date": "2026-12-17",
+   "title": "$ZK unlock: ~173M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ZK"
+   ],
+   "amount": "~173M ZK",
+   "usdM": 1.01,
+   "tokens": 173000000,
+   "tokensExact": false,
+   "coingeckoId": "zksync",
+   "priceChart": "prices/2026-12-17-zk-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-18-bank-of-japan-expected-rate-decision",
+   "date": "2026-12-18",
+   "title": "Bank of Japan expected rate decision",
+   "type": "macro",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://www.boj.or.jp/en/mopo/mpmdeci/index.htm",
+   "description": "The Bank of Japan will conclude its two-day Monetary Policy Meeting on December 18, 2026, and announce its latest interest rate decision.<br>Markets will monitor the decision for signals on the future direction of Japanese monetary policy, particularly whether the BOJ will maintain its current policy rate or continue tightening. The Governor's remarks at the post-meeting press conference will also be closely watched for guidance on inflation, economic conditions and the timing of potential future rate changes.<br><br><strong>Note:</strong> The meeting is scheduled for December 17-18. The exact announcement time has not been specified by the BOJ.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-18-bmt-unlock",
+   "date": "2026-12-18",
+   "title": "$BMT unlock: ~19.6M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "BMT"
+   ],
+   "amount": "~19.6M BMT",
+   "usdM": 0.26,
+   "tokens": 19600000,
+   "tokensExact": false,
+   "coingeckoId": "bubblemaps",
+   "priceChart": "prices/2026-12-18-bmt-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-19-coinbase-scheduled-platform-maintenance-and-temporary-downtime",
+   "date": "2026-12-19",
+   "title": "Coinbase scheduled platform maintenance and temporary downtime",
+   "type": "exchange",
+   "impact": "low",
+   "tickers": [],
+   "source": "https://status.exchange.coinbase.com",
+   "description": "Coinbase has rescheduled its platform maintenance from December 5 to December 19, 2026, starting at approximately 7:00 AM PT (15:00 UTC) and expected to last up to four hours.<br>During the maintenance, Coinbase Exchange will be temporarily unavailable across its website and APIs (REST, FIX, and WebSocket). Users will be unable to log in, trade, deposit, or withdraw.<br>Trading services will be restored in stages after the system upgrade.<br>On Coinbase.com, buying, selling, converting, spot trading, and certain transfer and payment services may also be unavailable or delayed. Coinbase confirms that user funds remain safe.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-19-pixel-unlock",
+   "date": "2026-12-19",
+   "title": "$PIXEL unlock: ~91.18M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "PIXEL"
+   ],
+   "amount": "~91.18M PIXEL",
+   "usdM": 0.21,
+   "tokens": 91180000,
+   "tokensExact": false,
+   "coingeckoId": "pixels",
+   "priceChart": "prices/2026-12-19-pixel-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-20-kaito-unlock",
+   "date": "2026-12-20",
+   "title": "$KAITO unlock: ~17.6M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "KAITO"
+   ],
+   "amount": "~17.6M KAITO",
+   "usdM": 1.97,
+   "tokens": 17600000,
+   "tokensExact": false,
+   "coingeckoId": "kaito",
+   "priceChart": "prices/2026-12-20-kaito-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-20-lista-unlock",
+   "date": "2026-12-20",
+   "title": "$LISTA unlock: ~33.44M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "LISTA"
+   ],
+   "amount": "~33.44M LISTA",
+   "usdM": 2.57,
+   "tokens": 33440000,
+   "tokensExact": false,
+   "coingeckoId": "lista",
+   "priceChart": "prices/2026-12-20-lista-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-20-zro-unlock",
+   "date": "2026-12-20",
+   "title": "$ZRO unlock: ~23.28M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "ZRO"
+   ],
+   "amount": "~23.28M ZRO",
+   "usdM": 14.77,
+   "tokens": 23280000,
+   "tokensExact": false,
+   "coingeckoId": "layerzero",
+   "priceChart": "prices/2026-12-20-zro-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-21-ant-listing-anthropic-joins-nasdaq-100-index",
+   "date": "2026-12-21",
+   "title": "$ANT listing: Anthropic joins Nasdaq-100 index",
+   "type": "listing",
+   "impact": "medium",
+   "tickers": [
+    "ANT"
+   ],
+   "source": "https://www.nasdaq.com/press-release/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual-december",
+   "description": "Anthropic (NASDAQ: ANT), the company behind Claude AI, will join the Nasdaq-100 Index before the market opens on December 21, 2026. The inclusion is being implemented under Nasdaq's Fast Entry provisions and will coincide with the index's annual December reconstitution.<br>The Nasdaq-100 tracks 100 of the largest non-financial companies listed on Nasdaq. More than 200 investment products with over $800 billion in assets track the index.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-21-dmc-unlock",
+   "date": "2026-12-21",
+   "title": "$DMC unlock: ~387M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "DMC"
+   ],
+   "amount": "~387M DMC",
+   "usdM": 0.08,
+   "tokens": 387000000,
+   "tokensExact": false,
+   "coingeckoId": "delorean",
+   "priceChart": "prices/2026-12-21-dmc-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-22-binance-delists-glmr-gns-hei-movr",
+   "date": "2026-12-22",
+   "title": "Binance delists GLMR, GNS, HEI, MOVR",
+   "type": "delisting",
+   "impact": "medium",
+   "tickers": [
+    "GLMR",
+    "GNS",
+    "HEI",
+    "MOVR"
+   ],
+   "source": "https://www.binance.com/en/support/announcement/detail/a9b5f94d2f3b4c8c9acf1ce01aae75de",
+   "description": "Binance will delist Moonbeam (GLMR), Gains Network (GNS), Heima (HEI) and Moonriver (MOVR) and cease spot trading for all associated trading pairs on December 22, 2026, at 03:00 UTC.<br>All open spot orders involving these tokens will be automatically canceled once trading ceases. The delisting follows Binance's periodic review of listed digital assets, which considers factors such as trading volume, liquidity, development activity, network security, regulatory compliance and tokenomics.<br><br><strong>⚠️ Important:</strong> This date refers to the end of spot trading. Deposits will stop being credited on December 23, 2026, at 03:00 UTC, while withdrawals are scheduled to remain available until February 21, 2027, at 03:00 UTC.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-22-mbg-unlock",
+   "date": "2026-12-22",
+   "title": "$MBG unlock: ~23.6M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "MBG"
+   ],
+   "amount": "~23.6M MBG",
+   "usdM": 2.46,
+   "tokens": 23600000,
+   "tokensExact": false,
+   "coingeckoId": "mbg-by-multibank-group",
+   "priceChart": "prices/2026-12-22-mbg-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-23-met-unlock",
+   "date": "2026-12-23",
+   "title": "$MET unlock: ~7.32M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "MET"
+   ],
+   "amount": "~7.32M MET",
+   "usdM": 1.2,
+   "tokens": 7320000,
+   "tokensExact": false,
+   "coingeckoId": "meteora",
+   "priceChart": "prices/2026-12-23-met-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-23-soon-unlock",
+   "date": "2026-12-23",
+   "title": "$SOON unlock: ~13.58M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SOON"
+   ],
+   "amount": "~13.58M SOON",
+   "usdM": 3.22,
+   "tokens": 13580000,
+   "tokensExact": false,
+   "coingeckoId": "soon-2",
+   "priceChart": "prices/2026-12-23-soon-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-24-mon-unlock",
+   "date": "2026-12-24",
+   "title": "$MON unlock: ~992M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "MON"
+   ],
+   "amount": "~992M MON",
+   "usdM": 6.21,
+   "tokens": 992420000,
+   "tokensExact": false,
+   "coingeckoId": "monad",
+   "priceChart": "prices/2026-12-24-mon-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-24-soso-unlock",
+   "date": "2026-12-24",
+   "title": "$SOSO unlock: ~23.46M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "SOSO"
+   ],
+   "amount": "~23.46M SOSO",
+   "usdM": 6.14,
+   "tokens": 23460000,
+   "tokensExact": false,
+   "coingeckoId": "sosovalue",
+   "priceChart": "prices/2026-12-24-soso-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-25-aioz-inflation-reduction-annual-rate-drops-from-6",
+   "date": "2026-12-25",
+   "title": "$AIOZ inflation reduction: Annual rate drops from 6% to 5%",
+   "type": "upgrade",
+   "impact": "low",
+   "tickers": [
+    "AIOZ"
+   ],
+   "source": "https://docs.aioz.network/overview/aioz-tokenomics",
+   "description": "AIOZ Network is scheduled to reduce its annual token inflation rate from 6% to 5% on December 25, 2026, as part of its Tokenomics 2.0 plan. The reduction is designed to gradually lower new token issuance while maintaining incentives for network validators and delegators.<br>Under the existing distribution model, 50% of newly minted AIOZ tokens goes to validators and delegators, while the remaining 50% is allocated to the treasury.<br><br><strong>ℹ️ Note:</strong> The reduction requires a governance proposal. As of November 4, 2026, the proposal had not yet been submitted.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-25-xpl-unlock",
+   "date": "2026-12-25",
+   "title": "$XPL unlock: ~228M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "XPL"
+   ],
+   "amount": "~228M XPL",
+   "usdM": 5.66,
+   "tokens": 227770000,
+   "tokensExact": false,
+   "coingeckoId": "plasma",
+   "priceChart": "prices/2026-12-25-xpl-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-26-sahara-unlock",
+   "date": "2026-12-26",
+   "title": "$SAHARA unlock: ~157M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SAHARA"
+   ],
+   "amount": "~157M SAHARA",
+   "usdM": 0.6,
+   "tokens": 156660000,
+   "tokensExact": false,
+   "coingeckoId": "sahara-ai",
+   "priceChart": "prices/2026-12-26-sahara-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-27-kntq-unlock",
+   "date": "2026-12-27",
+   "title": "$KNTQ unlock: ~12.92M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "KNTQ"
+   ],
+   "amount": "~12.92M KNTQ",
+   "usdM": 2.29,
+   "tokens": 12920000,
+   "tokensExact": false,
+   "coingeckoId": "kinetiq",
+   "priceChart": "prices/2026-12-27-kntq-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-28-stx-unlock",
+   "date": "2026-12-28",
+   "title": "$STX unlock: ~4.17M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "STX"
+   ],
+   "amount": "~4.17M STX",
+   "usdM": 0.82,
+   "tokens": 4170000,
+   "tokensExact": false,
+   "coingeckoId": "blockstack",
+   "priceChart": "prices/2026-12-28-stx-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-29-cards-unlock",
+   "date": "2026-12-29",
+   "title": "$CARDS unlock: ~59.26M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "CARDS"
+   ],
+   "amount": "~59.26M CARDS",
+   "usdM": 7.89,
+   "tokens": 59260000,
+   "tokensExact": false,
+   "coingeckoId": "collector-crypt",
+   "priceChart": "prices/2026-12-29-cards-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-29-ff-unlock",
+   "date": "2026-12-29",
+   "title": "$FF unlock: ~209M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "FF"
+   ],
+   "amount": "~209M FF",
+   "usdM": 9.13,
+   "tokens": 208860000,
+   "tokensExact": false,
+   "coingeckoId": "falcon-finance-ff",
+   "priceChart": "prices/2026-12-29-ff-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-30-sweat-minting-and-sweat-wallet-changes-in-current",
+   "date": "2026-12-30",
+   "title": "$SWEAT minting and Sweat Wallet changes in current form",
+   "type": "other",
+   "impact": "low",
+   "tickers": [
+    "SWEAT"
+   ],
+   "source": "https://help.swe.at/hc/sweat/articles/1790863361-sweat-wallet-and-sweat-end-on-30-december-2026-frequently-asked-questions",
+   "description": "Sweat Wallet and the current SWEAT earning model will end on December 30, 2026. From that date, minting new SWEAT tokens through verified physical activity will stop, along with Sweat Wallet services including Grow Jars, offers, raffles, quests, DAO features and SWEAT gas fee payments.<br>The SWEAT token itself will continue to exist on NEAR and supported EVM networks. Existing holders can continue managing their tokens through other compatible wallets.<br><br><strong>⚠️ Important:</strong> Users should back up their private keys or seed phrases and withdraw funds from Grow Jars before the shutdown. The Foundation will publish further details about the future of the app and token ecosystem at update.swe.at.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-30-kmno-unlock",
+   "date": "2026-12-30",
+   "title": "$KMNO unlock: ~229M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "KMNO"
+   ],
+   "amount": "~229M KMNO",
+   "usdM": 4.2,
+   "tokens": 229170000,
+   "tokensExact": false,
+   "coingeckoId": "kamino",
+   "priceChart": "prices/2026-12-30-kmno-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-31-icx-migration-deadline-to-soda-as-icon-network",
+   "date": "2026-12-31",
+   "title": "$ICX migration deadline to $SODA as ICON Network shuts down",
+   "type": "delisting",
+   "impact": "medium",
+   "tickers": [
+    "ICX",
+    "SODA"
+   ],
+   "source": "https://www.icon.foundation/blog/2026/final-date-set-for-sodax-migration-icon-network-to-shut-down-end-of-2026",
+   "description": "The ICON Network will be permanently shut down on December 31, 2026, marking the completion of its transition to the SODAX ecosystem. ICX holders must migrate their tokens to SODA at a 1:1 ratio before the deadline.<br>From September 25, 2026, only one-way ICX-to-SODA migration is supported. After December 31, the ICON blockchain will be permanently halted, and no further token migrations will be possible. A read-only archive will remain available for historical transaction lookups.<br><br><strong>⚠️ Important:</strong> Holders with pending migration requests must open a support ticket with the SODAX team by December 31, 2026, to complete the process.",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-31-hbar-unlock",
+   "date": "2026-12-31",
+   "title": "$HBAR unlock: ~3.828B tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "HBAR"
+   ],
+   "amount": "~3.828B HBAR",
+   "usdM": 180.54,
+   "tokens": 3828000000,
+   "tokensExact": false,
+   "coingeckoId": "hedera-hashgraph",
+   "priceChart": "prices/2026-12-31-hbar-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2026-12-31-kcs-unlock",
+   "date": "2026-12-31",
+   "title": "$KCS unlock: ~2.5M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "KCS"
+   ],
+   "amount": "~2.5M KCS",
+   "usdM": 10.75,
+   "tokens": 2500000,
+   "tokensExact": false,
+   "coingeckoId": "kucoin-shares",
+   "priceChart": "prices/2026-12-31-kcs-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-01-bnb-chain-post-quantum-testnet-rollout",
+   "date": "2027-01-01",
+   "title": "$BNB Chain post-quantum testnet rollout",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [
+    "BNB"
+   ],
+   "source": "https://www.bnbchain.org/en/blog/bnb-chains-next-steps-in-post-quantum-security",
+   "description": "BNB Chain is targeting January 2027 for the first post-quantum security testnet rollout under its proposed BEP-713 roadmap. The initial phase will introduce built-in verification tools for quantum-resistant digital signatures through BEP-736, allowing developers to test post-quantum authentication with ERC-4337 smart accounts.<br><br><strong>ℹ️ Note:</strong> This is an early testing phase, not a full network upgrade. Later phases will address account keys, node communications and validator consensus. No mainnet activation date has been announced.",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-04-federal-reserve-enables-cross-border-transaction-support-through",
+   "date": "2027-01-04",
+   "title": "Federal Reserve enables cross-border transaction support through FedNow",
+   "type": "exchange",
+   "impact": "high",
+   "tickers": [],
+   "source": "https://x.com/WatcherGuru/status/2130689350362943506",
+   "verified": false
+  },
+  {
+   "slug": "2027-01-05-massachusetts-crypto-atm-ban-legislative-deadline",
+   "date": "2027-01-05",
+   "title": "Massachusetts crypto ATM ban legislative deadline",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://coinmarketcap.com/academy/article/massachusetts-crypto-atm-ban-faces-jan-5-deadline",
+   "description": "Massachusetts lawmakers face a January 5, 2027, deadline to pass legislation banning cryptocurrency ATM kiosks statewide and obtain the governor's signature. The proposal is intended to address fraud and theft involving crypto ATMs, which have been used by scammers to trick victims into transferring funds.<br><br><strong>⚠️ Important:</strong> The ban has not yet been enacted. If lawmakers fail to approve the measure by the deadline, it will need to be reintroduced in the next legislative session.",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-05-ena-unlock",
+   "date": "2027-01-05",
+   "title": "$ENA unlock: 93.75M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ENA"
+   ],
+   "source": "https://docs.ethena.fi/overview/ena/tokenomics",
+   "amount": "93.75M ENA",
+   "usdM": 9.4,
+   "tokens": 93750000,
+   "tokensExact": true,
+   "coingeckoId": "ethena",
+   "breakdown": [
+    {
+     "allocation": "Core Contributors",
+     "tokens": 93750000
+    }
+   ],
+   "priceChart": "prices/2027-01-05-ena-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-05-gram-unlock",
+   "date": "2027-01-05",
+   "title": "$GRAM unlock: 36.59M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "GRAM"
+   ],
+   "source": "https://tonviewer.com/EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2",
+   "amount": "36.59M GRAM",
+   "usdM": 27.95,
+   "tokens": 36593858,
+   "tokensExact": true,
+   "coingeckoId": "the-open-network",
+   "breakdown": [
+    {
+     "allocation": "TON Believers Fund",
+     "tokens": 36593858
+    }
+   ],
+   "priceChart": "prices/2027-01-05-gram-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-06-hype-unlock",
+   "date": "2027-01-06",
+   "title": "$HYPE unlock: ~9.51M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "HYPE"
+   ],
+   "amount": "~9.51M HYPE",
+   "usdM": 573.74,
+   "tokens": 9510000,
+   "tokensExact": false,
+   "coingeckoId": "hyperliquid",
+   "breakdown": [
+    {
+     "allocation": "Core Contributors",
+     "tokens": 9510000
+    }
+   ],
+   "priceChart": "prices/2027-01-06-hype-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-07-bank-of-japan-launches-tokenized-current-account-deposits",
+   "date": "2027-01-07",
+   "title": "Bank of Japan launches tokenized current account deposits proof-of-concept",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://x.com/CoinDesk/status/2130667115288088576",
+   "verified": false
+  },
+  {
+   "slug": "2027-01-07-kgen-unlock",
+   "date": "2027-01-07",
+   "title": "$KGEN unlock: ~4.583M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "KGEN"
+   ],
+   "source": "https://kgen.gitbook.io/kgen/tokenomics/usdkgen/usdkgen-allocation-and-unlock-schedule",
+   "amount": "~4.583M KGEN",
+   "usdM": 0.29,
+   "tokens": 4583333,
+   "tokensExact": false,
+   "coingeckoId": "kgen",
+   "breakdown": [
+    {
+     "allocation": "Community",
+     "tokens": 3000000
+    },
+    {
+     "allocation": "Treasury",
+     "tokens": 1583333
+    }
+   ],
+   "priceChart": "prices/2027-01-07-kgen-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-08-us-jobs-report-nfp-dec",
+   "date": "2027-01-08",
+   "time": "13:30",
+   "title": "US jobs report / NFP (Dec)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-01-08-sxt-unlock",
+   "date": "2027-01-08",
+   "title": "$SXT unlock: ~81.71M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SXT"
+   ],
+   "source": "https://www.spaceandtime.io/blog/introducing-the-space-and-time-sxt-token",
+   "amount": "~81.71M SXT",
+   "usdM": 0.58,
+   "tokens": 81714457,
+   "tokensExact": false,
+   "coingeckoId": "space-and-time",
+   "breakdown": [
+    {
+     "allocation": "Investors",
+     "tokens": 30584097
+    },
+    {
+     "allocation": "Team",
+     "tokens": 26494000
+    },
+    {
+     "allocation": "Ecosystem Development",
+     "tokens": 24636360
+    }
+   ],
+   "priceChart": "prices/2027-01-08-sxt-unlock.json",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-09-fincen-delayed-order-on-mexc-transfers-takes-effect",
+   "date": "2027-01-09",
+   "title": "FinCEN delayed order on MEXC transfers takes effect",
+   "type": "regulation",
+   "impact": "low",
+   "tickers": [],
+   "source": "https://www.fincen.gov/news/news-releases/fincen-extends-effective-date-order-prohibiting-certain-transmittals-funds-involving-mexc-global",
+   "description": "FinCEN's delayed order restricting certain fund transfers involving cryptocurrency exchange MEXC takes effect on January 9, 2027.<br>The order prohibits covered U.S. financial institutions from transmitting funds to or receiving funds from MEXC.<br>The 30-day delay postpones the enforcement date but does not отменяет the underlying restrictions.<br>The measure applies to covered U.S. financial institutions and does not constitute a global ban on MEXC.",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-13-us-cpi-dec",
+   "date": "2027-01-13",
+   "time": "13:30",
+   "title": "US CPI (Dec)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-01-18-usd1-occ-final-genius-act-rule-takes-effect",
+   "date": "2027-01-18",
+   "title": "GENIUS Act OCC final rule effective date",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [
+    "USD1"
+   ],
+   "source": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html",
+   "description": "The Office of the Comptroller of the Currency (OCC) will implement its final regulations under the GENIUS Act on January 18, 2027. The rules establish regulatory requirements for permitted payment stablecoin issuers, covering licensing, reserve assets, redemption, capital requirements, risk management and supervision.<br><br><strong>⚠️ Important:</strong> The regulation applies to stablecoin issuers within the OCC's jurisdiction. It does not represent a separate compliance deadline or a specific regulatory action against USD1.",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-18-fdic-genius-act-rule-for-bank-stablecoin-issuance",
+   "date": "2027-01-18",
+   "title": "FDIC GENIUS Act rule for bank stablecoin issuance takes effect",
+   "type": "regulation",
+   "impact": "high",
+   "tickers": [],
+   "source": "https://x.com/EleanorTerrett/status/2131092562450457010",
+   "verified": false
+  },
+  {
+   "slug": "2027-01-19-coinbase-target-for-100-quantum-resistant-bitcoin-custody",
+   "date": "2027-01-19",
+   "title": "Coinbase target for 100% quantum-resistant Bitcoin custody",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [
+    "BTC",
+    "COIN"
+   ],
+   "source": "https://x.com/CoinDesk/status/2131029250446655573",
+   "verified": false
+  },
+  {
+   "slug": "2027-01-19-btc-custody-on-coinbase-scheduled-to-reach-full",
+   "date": "2027-01-19",
+   "title": "$BTC custody on Coinbase scheduled to reach full post-quantum protection",
+   "type": "exchange",
+   "impact": "medium",
+   "tickers": [
+    "BTC"
+   ],
+   "source": "https://x.com/Cointelegraph/status/2131169752361890060",
+   "verified": false
+  },
+  {
+   "slug": "2027-01-25-spain-financial-intelligence-unit-crypto-freeze-power-takes",
+   "date": "2027-01-25",
+   "title": "Spain financial intelligence unit crypto freeze power takes effect",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://www.boe.es/eli/es/rdl/2026/11/24/44/dof/spa/pdf",
+   "description": "Spain is scheduled to introduce expanded powers for its financial intelligence unit, Sepblac, on January 25, 2027, under Royal Decree-Law 44/2026.<br>The new provisions would allow Sepblac to temporarily suspend the use of bank, payment and cryptoasset accounts for up to five business days when there are indications of money laundering or terrorist financing. Pending transactions could be suspended for up to ten business days. Any extension beyond these limits would require judicial approval at the request of the public prosecutor.<br><br><strong>⚠️ Important:</strong> The decree-law requires parliamentary validation before these provisions can take effect. The January 25 date is therefore conditional, not yet an unconditional implementation deadline.",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-26-eth-glamsterdam-mainnet-upgrade-target-date",
+   "date": "2027-01-26",
+   "title": "$ETH Glamsterdam mainnet upgrade target date",
+   "type": "upgrade",
+   "impact": "medium",
+   "tickers": [
+    "ETH"
+   ],
+   "source": "https://ethereum-magicians.org/t/all-core-devs-execution-acde-250-december-3-2026/30463/2",
+   "description": "Ethereum core developers have pencilled in January 26, 2027 (epoch 505600) as the target date for the Glamsterdam mainnet  upgrade.<br>The upgrade aims to improve Ethereum Layer 1 scalability through enshrined Proposer-Builder Separation (ePBS), Block-Level Access Lists (BALs), and changes to gas pricing.<br>The target date is conditional on the successful Glamsterdam activation on the Hoodi testnet, scheduled for December 15, 2026. Final mainnet confirmation is still pending.",
+   "verified": true
+  },
+  {
+   "slug": "2027-01-27-fomc-rate-decision",
+   "date": "2027-01-27",
+   "time": "19:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-01-31-eth-metamask-sunsets-validator-and-pooled-staking-services",
+   "date": "2027-01-31",
+   "title": "$ETH MetaMask sunsets Validator and Pooled Staking services",
+   "type": "other",
+   "impact": "low",
+   "tickers": [
+    "ETH"
+   ],
+   "source": "https://x.com/Cointelegraph/status/2131637927973130440",
+   "verified": false
+  },
+  {
+   "slug": "2027-02-04-gram-unlock",
+   "date": "2027-02-04",
+   "title": "$GRAM unlock: 36.59M tokens",
+   "type": "unlock",
+   "impact": "medium",
+   "tickers": [
+    "GRAM"
+   ],
+   "source": "https://tonviewer.com/EQDtFpEwcFAEcRe5mLVh2N6C0x-_hJEM7W61_JLnSF74p4q2",
+   "amount": "36.59M GRAM",
+   "usdM": 27.95,
+   "tokens": 36593858,
+   "tokensExact": true,
+   "coingeckoId": "the-open-network",
+   "breakdown": [
+    {
+     "allocation": "TON Believers Fund",
+     "tokens": 36593858
+    }
+   ],
+   "verified": true
+  },
+  {
+   "slug": "2027-02-05-us-jobs-report-nfp-jan",
+   "date": "2027-02-05",
+   "time": "13:30",
+   "title": "US jobs report / NFP (Jan)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-02-05-ena-unlock",
+   "date": "2027-02-05",
+   "title": "$ENA unlock: 93.75M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "ENA"
+   ],
+   "source": "https://docs.ethena.fi/overview/ena/tokenomics",
+   "amount": "93.75M ENA",
+   "usdM": 9.4,
+   "tokens": 93750000,
+   "tokensExact": true,
+   "coingeckoId": "ethena",
+   "breakdown": [
+    {
+     "allocation": "Core Contributors",
+     "tokens": 93750000
+    }
+   ],
+   "verified": true
+  },
+  {
+   "slug": "2027-02-06-hype-unlock",
+   "date": "2027-02-06",
+   "title": "$HYPE unlock: ~9.51M tokens",
+   "type": "unlock",
+   "impact": "high",
+   "tickers": [
+    "HYPE"
+   ],
+   "amount": "~9.51M HYPE",
+   "usdM": 573.74,
+   "tokens": 9510000,
+   "tokensExact": false,
+   "coingeckoId": "hyperliquid",
+   "breakdown": [
+    {
+     "allocation": "Core Contributors",
+     "tokens": 9510000
+    }
+   ],
+   "verified": true
+  },
+  {
+   "slug": "2027-02-07-kgen-unlock",
+   "date": "2027-02-07",
+   "title": "$KGEN unlock: ~4.583M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "KGEN"
+   ],
+   "source": "https://kgen.gitbook.io/kgen/tokenomics/usdkgen/usdkgen-allocation-and-unlock-schedule",
+   "amount": "~4.583M KGEN",
+   "usdM": 0.29,
+   "tokens": 4583333,
+   "tokensExact": false,
+   "coingeckoId": "kgen",
+   "breakdown": [
+    {
+     "allocation": "Community",
+     "tokens": 3000000
+    },
+    {
+     "allocation": "Treasury",
+     "tokens": 1583333
+    }
+   ],
+   "verified": true
+  },
+  {
+   "slug": "2027-02-08-sxt-unlock",
+   "date": "2027-02-08",
+   "title": "$SXT unlock: ~81.71M tokens",
+   "type": "unlock",
+   "impact": "low",
+   "tickers": [
+    "SXT"
+   ],
+   "source": "https://www.spaceandtime.io/blog/introducing-the-space-and-time-sxt-token",
+   "amount": "~81.71M SXT",
+   "usdM": 0.58,
+   "tokens": 81714457,
+   "tokensExact": false,
+   "coingeckoId": "space-and-time",
+   "breakdown": [
+    {
+     "allocation": "Investors",
+     "tokens": 30584097
+    },
+    {
+     "allocation": "Team",
+     "tokens": 26494000
+    },
+    {
+     "allocation": "Ecosystem Development",
+     "tokens": 24636360
+    }
+   ],
+   "verified": true
+  },
+  {
+   "slug": "2027-02-11-us-cpi-jan",
+   "date": "2027-02-11",
+   "time": "13:30",
+   "title": "US CPI (Jan)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-03-01-china-blockchain-digital-identity-regulations-take-effect",
+   "date": "2027-03-01",
+   "title": "China blockchain digital identity regulations take effect",
+   "type": "regulation",
+   "impact": "medium",
+   "tickers": [],
+   "source": "https://datacompliancechina.com/laws/distributed-digital-identity-interoperability-provisions",
+   "description": "China's new regulations on distributed digital identity interoperability and mutual recognition will take effect on March 1, 2027. Issued jointly by 11 government authorities, including the Cyberspace Administration of China and the People's Bank of China, the rules establish a framework for blockchain-based digital identity verification across government services and private-sector platforms.<br>The regulations define requirements for identity registration, cryptographic key management, verifiable credentials and cross-platform identity recognition. They also encourage applications in finance, taxation, transportation, customs and AI agent identification.<br><br><strong>⚠️ Important:</strong> Digital identity registration is voluntary. The regulations establish a national blockchain-based identity framework and do not introduce a cryptocurrency or token.",
+   "verified": true
+  },
+  {
+   "slug": "2027-03-05-us-jobs-report-nfp-feb",
+   "date": "2027-03-05",
+   "time": "13:30",
+   "title": "US jobs report / NFP (Feb)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-03-10-us-cpi-feb",
+   "date": "2027-03-10",
+   "time": "13:30",
+   "title": "US CPI (Feb)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-03-17-fomc-rate-decision",
+   "date": "2027-03-17",
+   "time": "18:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-03-31-sol-mainnet-post-quantum-security-upgrade-target",
+   "date": "2027-03-31",
+   "title": "$SOL mainnet post-quantum security upgrade target",
+   "type": "upgrade",
+   "impact": "high",
+   "tickers": [
+    "SOL"
+   ],
+   "source": "https://solana.com/news/solana-is-going-post-quantum",
+   "description": "Solana core developers are targeting March 31, 2027, to introduce post-quantum asset protection on mainnet. The upgrade will allow users to pre-register backup recovery keys using quantum-resistant signature schemes, including Falcon-512, ML-DSA-44, and SLH-DSA-128s.<br><br><strong>ℹ️ Note:</strong> This milestone covers asset protection, not the full transition to post-quantum consensus. The separate Quantumglow upgrade for validators is targeted for the end of 2027.",
+   "verified": true
+  },
+  {
+   "slug": "2027-04-02-us-jobs-report-nfp-mar",
+   "date": "2027-04-02",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Mar)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-04-13-us-cpi-mar",
+   "date": "2027-04-13",
+   "time": "12:30",
+   "title": "US CPI (Mar)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-04-28-fomc-rate-decision",
+   "date": "2027-04-28",
+   "time": "18:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-05-07-us-jobs-report-nfp-apr",
+   "date": "2027-05-07",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Apr)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-05-12-us-cpi-apr",
+   "date": "2027-05-12",
+   "time": "12:30",
+   "title": "US CPI (Apr)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-06-04-us-jobs-report-nfp-may",
+   "date": "2027-06-04",
+   "time": "12:30",
+   "title": "US jobs report / NFP (May)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-06-09-fomc-rate-decision",
+   "date": "2027-06-09",
+   "time": "18:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-06-10-us-cpi-may",
+   "date": "2027-06-10",
+   "time": "12:30",
+   "title": "US CPI (May)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-06-12-senate-defense-bill-extends-fed-cbdc-issuance-ban",
+   "date": "2027-06-12",
+   "title": "Senate defense bill extends Fed CBDC issuance ban deadline",
+   "type": "regulation",
+   "impact": "low",
+   "tickers": [],
+   "source": "https://x.com/EleanorTerrett/status/2130669527306313729",
+   "verified": false
+  },
+  {
+   "slug": "2027-07-02-us-jobs-report-nfp-jun",
+   "date": "2027-07-02",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Jun)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-07-14-us-cpi-jun",
+   "date": "2027-07-14",
+   "time": "12:30",
+   "title": "US CPI (Jun)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-07-28-fomc-rate-decision",
+   "date": "2027-07-28",
+   "time": "18:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-08-06-us-jobs-report-nfp-jul",
+   "date": "2027-08-06",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Jul)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-08-11-us-cpi-jul",
+   "date": "2027-08-11",
+   "time": "12:30",
+   "title": "US CPI (Jul)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-09-03-us-jobs-report-nfp-aug",
+   "date": "2027-09-03",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Aug)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-09-14-us-cpi-aug",
+   "date": "2027-09-14",
+   "time": "12:30",
+   "title": "US CPI (Aug)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-09-15-fomc-rate-decision",
+   "date": "2027-09-15",
+   "time": "18:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-10-08-us-jobs-report-nfp-sep",
+   "date": "2027-10-08",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Sep)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-10-14-us-cpi-sep",
+   "date": "2027-10-14",
+   "time": "12:30",
+   "title": "US CPI (Sep)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-10-27-fomc-rate-decision",
+   "date": "2027-10-27",
+   "time": "18:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-11-05-us-jobs-report-nfp-oct",
+   "date": "2027-11-05",
+   "time": "12:30",
+   "title": "US jobs report / NFP (Oct)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-11-10-us-cpi-oct",
+   "date": "2027-11-10",
+   "time": "13:30",
+   "title": "US CPI (Oct)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-11-17-fomc-rate-decision",
+   "date": "2027-11-17",
+   "time": "19:00",
+   "title": "FOMC rate decision",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-12-03-us-jobs-report-nfp-nov",
+   "date": "2027-12-03",
+   "time": "13:30",
+   "title": "US jobs report / NFP (Nov)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2027-12-10-us-cpi-nov",
+   "date": "2027-12-10",
+   "time": "13:30",
+   "title": "US CPI (Nov)",
+   "type": "macro",
+   "impact": "high",
+   "tickers": [],
+   "verified": true
+  },
+  {
+   "slug": "2028-03-31-russia-central-bank-to-require-large-companies-to",
+   "date": "2028-03-31",
+   "title": "Russia Central Bank to require large companies to report crypto holdings",
+   "type": "regulation",
+   "impact": "low",
+   "tickers": [
+    "BTC"
+   ],
+   "source": "https://www.cbr.ru/develop/cryptocurrency",
+   "description": "The Central Bank of Russia proposes requiring selected medium-sized and large companies to report their cryptocurrency holdings and other financial assets on a quarterly basis starting in Q1 2028.<br>Companies meeting at least one of the specified financial thresholds of RUB 1 billion will have to disclose the ruble value of their digital assets, distinguishing changes caused by transactions from those resulting from market price fluctuations.<br><br><strong>ℹ️ Note:</strong> The requirement is part of a draft regulation and remains subject to approval.",
+   "verified": true
+  }
+ ]
+}

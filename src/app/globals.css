@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+/* Dark theme first. Colors live in variables so a light theme can be added later by redefining them. */
+:root {
+  color-scheme: dark;
+  --bg: #0b0d10;
+  --surface: #12161b;
+  --surface-2: #1a1f26;
+  --line: #232a33;
+  --line-2: #344050;
+  --fg: #e7eaee;
+  --fg-2: #b3bcc6;
+  --muted: #7d8894;
+  --accent: #5eb0ff;
+  --high: #ff8a5c;
+  --warn: #f2c14e;
+  --up: #3fb68b;
+  --down: #f6465d;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-line: var(--line);
+  --color-line-2: var(--line-2);
+  --color-fg: var(--fg);
+  --color-fg-2: var(--fg-2);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-high: var(--high);
+  --color-warn: var(--warn);
+  --color-up: var(--up);
+  --color-down: var(--down);
+  --font-sans: var(--font-geist-sans), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+}
+
+html {
+  background: var(--bg);
+  -webkit-text-size-adjust: 100%;
+  /* Sticky header height (70px + 1px border): the calendar filter bar sticks below it, anchors scroll past it. */
+  --header-h: 71px;
+  scroll-padding-top: calc(var(--header-h) + 0.5rem);
+}
+
+/* Page column, 4 layouts (Tailwind default breakpoints):
+     < 768   phone:   full width, 16 px gutter
+     768+    tablet:  768 px column, 24 px gutter
+     1024+   laptop:  1024 px column, 32 px gutter
+     1280+   desktop: 1280 px column, 32 px gutter
+   --gutter is also used by full-bleed bars inside the column (-mx-(--gutter) px-(--gutter)). */
+:root {
+  --gutter: 1rem;
+}
+@media (width >= 48rem) {
+  :root {
+    --gutter: 1.5rem;
+  }
+}
+@media (width >= 64rem) {
+  :root {
+    --gutter: 2rem;
+  }
+}
+@utility page-col {
+  width: 100%;
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+  @media (width >= 48rem) {
+    max-width: 48rem;
+  }
+  @media (width >= 64rem) {
+    max-width: 64rem;
+  }
+  @media (width >= 80rem) {
+    max-width: 80rem;
+  }
+}
+
+/* Price ticker (PriceTicker.tsx): the track holds the list twice and slides by half its width, so the loop is seamless.
+   Reduced motion: no animation, the strip scrolls by swipe instead. */
+.ticker {
+  overflow: hidden;
+}
+.ticker-track {
+  animation: ticker 60s linear infinite;
+}
+.ticker:hover .ticker-track {
+  animation-play-state: paused;
+}
+@keyframes ticker {
+  to {
+    transform: translateX(-50%);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .ticker {
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+  .ticker-track {
+    animation: none;
+  }
+}
+
+/* Header logo glitch (GlitchLogo.tsx): a light hint of TV interference, not cyberpunk.
+   Red and cyan copies of the mark (masked with --logo) split off by 1-2 px in horizontal bands, the mark jitters by 1 px.
+   Runs only while [data-glitch] is set (400 ms bursts); never with reduced motion. */
+.glitch-layer {
+  position: absolute;
+  inset: 0;
+  opacity: 0;
+  pointer-events: none;
+  mix-blend-mode: screen;
+  mask: var(--logo) center / contain no-repeat;
+}
+.glitch-r {
+  background: #ff3b5c;
+}
+.glitch-c {
+  background: #3ee8ff;
+}
+.glitch[data-glitch] .glitch-base {
+  animation: glitch-base 400ms steps(1) both;
+}
+.glitch[data-glitch] .glitch-r {
+  animation: glitch-r 400ms steps(1) both;
+}
+.glitch[data-glitch] .glitch-c {
+  animation: glitch-c 400ms steps(1) both;
+}
+@keyframes glitch-base {
+  0%, 100% { transform: none; }
+  20% { transform: translateX(1px); }
+  45% { transform: translateX(-1px); }
+  70% { transform: none; }
+}
+@keyframes glitch-r {
+  0% { opacity: 0.55; transform: translateX(-2px); clip-path: inset(10% 0 62% 0); }
+  20% { opacity: 0.55; transform: translateX(1px); clip-path: inset(55% 0 20% 0); }
+  40% { opacity: 0.45; transform: translateX(-1px); clip-path: inset(30% 0 45% 0); }
+  60% { opacity: 0.55; transform: translateX(2px); clip-path: inset(75% 0 5% 0); }
+  80% { opacity: 0.35; transform: translateX(-1px); clip-path: inset(0 0 80% 0); }
+  100% { opacity: 0; transform: none; clip-path: none; }
+}
+@keyframes glitch-c {
+  0% { opacity: 0.55; transform: translateX(2px); clip-path: inset(48% 0 28% 0); }
+  20% { opacity: 0.45; transform: translateX(-1px); clip-path: inset(5% 0 70% 0); }
+  40% { opacity: 0.55; transform: translateX(1px); clip-path: inset(65% 0 12% 0); }
+  60% { opacity: 0.4; transform: translateX(-2px); clip-path: inset(20% 0 58% 0); }
+  80% { opacity: 0.35; transform: translateX(1px); clip-path: inset(85% 0 0 0); }
+  100% { opacity: 0; transform: none; clip-path: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .glitch-layer {
+    display: none;
+  }
+  .glitch[data-glitch] .glitch-base {
+    animation: none;
+  }
+}
+
+body {
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--font-sans);
+}
+
+a {
+  text-underline-offset: 3px;
+}
+
+/* Tailwind v4 preflight resets button cursor to default; interactive controls should show a pointer. */
+@layer base {
+  button:not(:disabled),
+  select:not(:disabled),
+  summary,
+  [role="button"] {
+    cursor: pointer;
+  }
+}

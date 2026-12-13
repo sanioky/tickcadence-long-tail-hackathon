@@ -1,0 +1,1360 @@
+{
+ "schemaVersion": 1,
+ "month": "2026-11",
+ "briefs": [
+  {
+   "slug": "2026-11-23-morning",
+   "at": "2026-11-23T09:56:32.006Z",
+   "kind": "morning",
+   "news": [
+    {
+     "headline": "US spot crypto ETFs record $1.79B weekly BTC outflows and $314.17M ETH outflows",
+     "why": "Highlights heavy institutional capital withdrawal across major digital asset ETFs",
+     "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2124752549521572120",
+      "https://x.com/WuBlockchain/status/2124689178508300727"
+     ]
+    },
+    {
+     "headline": "Binance BTC open interest falls nearly 40% in largest dollar deleveraging in BTC history",
+     "why": "Reflects historic unwinding of derivative leverage on the largest crypto venue",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2124769211507757462"
+     ]
+    },
+    {
+     "headline": "Fusionist exploited for over $2M as attacker dumps ACE and deposits 1,150 ETH to Tornado Cash",
+     "why": "Protocol compromise creates immediate sell pressure on ACE and highlights ongoing security risks",
+     "assets": [
+      "ACE",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2124686123490570536"
+     ]
+    },
+    {
+     "headline": "Ripple RLUSD circulating supply reaches record $2.87B, overtaking USD1",
+     "why": "Demonstrates rapid expansion of RLUSD stablecoin liquidity",
+     "assets": [
+      "RLUSD"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2124797846427689378"
+     ]
+    },
+    {
+     "headline": "South Korea FSC to tighten oversight on crypto transfers to overseas exchanges",
+     "why": "Increases regulatory compliance requirements and monitoring for cross-border asset flows",
+     "assets": [],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2124702080644624727"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "OKX",
+     "update": "OKX launches Simple Options trading on tokenized stocks starting from 0.01 contract size"
+    }
+   ],
+   "posts": [
+    "Morning Brief · Mon Nov 23\n\n$BTC 61,419 (+2.1%)\n$ETH 1,722 (+1.6%)\n$SOL 72.22 (+3.2%)\n$BNB 556.57 (+1.5%)\n$XRP 0.9369 (+1.1%)\n\nThread ↓",
+    "2/9 US spot crypto ETFs record $1.79B weekly BTC outflows and $314.17M ETH outflows\n\nWhy it matters: Highlights heavy institutional capital withdrawal across major digital asset ETFs\nAssets: $BTC, $ETH, $SOL, $XRP",
+    "3/9 Binance BTC open interest falls nearly 40% in largest dollar deleveraging in BTC history\n\nWhy it matters: Reflects historic unwinding of derivative leverage on the largest crypto venue\nAssets: $BTC",
+    "4/9 Fusionist exploited for over $2M as attacker dumps ACE and deposits 1,150 ETH to Tornado Cash\n\nWhy it matters: Protocol compromise creates immediate sell pressure on ACE and highlights ongoing security risks\nAssets: $ACE, $ETH",
+    "5/9 Ripple RLUSD circulating supply reaches record $2.87B, overtaking USD1\n\nWhy it matters: Demonstrates rapid expansion of RLUSD stablecoin liquidity\nAssets: $RLUSD",
+    "6/9 South Korea FSC to tighten oversight on crypto transfers to overseas exchanges\n\nWhy it matters: Increases regulatory compliance requirements and monitoring for cross-border asset flows",
+    "7/9 Exchange updates\n• OKX: OKX launches Simple Options trading on tokenized stocks starting from 0.01 contract size",
+    "8/9 Token unlocks this week\n• Tue Nov 24, $MON unlock: 16.61B MON ($218M, 32.37% of released supply)",
+    "9/9 Calendar, next 7 days (UTC)\n• Tue Nov 24, $MON unlock: 16.61B MON ($218M, 32.37% of released supply)\n• Sat Nov 28, Binance hosts Binance Blockchain Week in Bangkok\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-23-evening",
+   "at": "2026-11-23T21:49:11.598Z",
+   "kind": "evening",
+   "news": [],
+   "exchangeUpdates": [],
+   "posts": [
+    "Evening Brief · Mon Nov 23\n\n$BTC 61,104 🟢 +0.3%\n$ETH 1,715 🔴 −0.3%\n$SOL 72.17 🟢 +2.6%\n$BNB 556.85 🔴 −0.1%\n$XRP 0.9390 🟢 +1.4%\n\nThread 🧵👇",
+    "2/3 📊 Top-50 movers, 24h\n\n🟢 Up: $PEARL +22.6% · $QNT +10.9% · $ALGO +8.1%\n🔴 Down: $VVV −6.6% · $WLFI −4.1% · $SKY −3.2%\n\nBreadth: 32/50 green",
+    "3/3 📅 Tomorrow, Tue Nov 24 (UTC)\n• $MON unlock: 16.61B MON ($218M, 32.37% of released supply)\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-24-morning",
+   "at": "2026-11-24T07:31:45.524Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "Bitcoin drops below $60,000 as US spot ETFs shed $570 million across five consecutive outflow days",
+     "why": "Massive institutional ETF outflows and long liquidations drove BTC under $60,000 and ETH below $1,700",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2125063927918936294",
+      "https://x.com/Cointelegraph/status/2125066590584709157",
+      "https://x.com/WuBlockchain/status/2125096871551279390",
+      "https://x.com/Cointelegraph/status/2125114949622022334"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "BlackRock launches its first tokenized money market fund in Hong Kong supporting stablecoin investments",
+     "why": "Expands institutional tokenized product availability and stablecoin integration across the Asia-Pacific region",
+     "assets": [],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2125110501243859379",
+      "https://x.com/Cointelegraph/status/2125112449963573367"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "South Korea's FSC unveils Digital Asset Act lifting the 2017 ICO ban and capping exchange shareholders at 20%",
+     "why": "Major structural regulatory overhaul for the South Korean crypto market, affecting exchange ownership and token issuance",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125121131111665904"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "CFTC staff issues advisory allowing derivatives platforms to count BTC, ETH and stablecoins for operating costs",
+     "why": "Provides official regulatory clarity enabling regulated US derivatives venues to utilize crypto assets for financial resources",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/EleanorTerrett/status/2125002540689293447",
+      "https://x.com/Cointelegraph/status/2125004206134227296"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "European Union proposes 22nd sanctions package targeting approximately 60 Russian banks and crypto platforms",
+     "why": "Aims to cut off sanctions evasion channels utilizing crypto platforms and payment networks linked to Russia",
+     "assets": [],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2124925692521701661",
+      "https://x.com/Cointelegraph/status/2124951345614450910"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "Upbit",
+     "update": "Flagged Zero Gravity (0G) as investment-caution and suspended deposits due to supply concerns on Nov 24."
+    },
+    {
+     "exchange": "Upbit",
+     "update": "Listed Rocket Pool (RPL), Acurast (ACU), and deBridge (DBR) in BTC/USDT and Orochi Network (ON) on Nov 24."
+    },
+    {
+     "exchange": "Bithumb",
+     "update": "Listed Orochi Network (ON), Sanctum (SANC), and Subsquid (SQD) in KRW markets on November 24."
+    }
+   ],
+   "posts": [
+    "Morning Brief · Tue Nov 24\n\n$BTC 60,370 🔴 −1.7%\n$ETH 1,695 🔴 −1.6%\n$SOL 71.64 🔴 −0.6%\n$BNB 551.88 🔴 −0.8%\n$XRP 0.9440 🟢 +0.6%\n\nThread 🧵👇",
+    "2/10 📉 Bitcoin drops below $60,000 as US spot ETFs shed $570 million across five consecutive outflow days\n\nWhy it matters: Massive institutional ETF outflows and long liquidations drove BTC under $60,000 and ETH below $1,700\nAssets: $BTC, $ETH",
+    "3/10 🏦 BlackRock launches its first tokenized money market fund in Hong Kong supporting stablecoin investments\n\nWhy it matters: Expands institutional tokenized product availability and stablecoin integration across the Asia-Pacific region",
+    "4/10 🏛️ South Korea's FSC unveils Digital Asset Act lifting the 2017 ICO ban and capping exchange shareholders at 20%\n\nWhy it matters: Major structural regulatory overhaul for the South Korean crypto market, affecting exchange ownership and token issuance",
+    "5/10 🏛️ CFTC staff issues advisory allowing derivatives platforms to count BTC, ETH and stablecoins for operating costs\n\nWhy it matters: Provides official regulatory clarity enabling regulated US derivatives venues to utilize crypto assets for financial resources",
+    "6/10 🏛️ European Union proposes 22nd sanctions package targeting approximately 60 Russian banks and crypto platforms\n\nWhy it matters: Aims to cut off sanctions evasion channels utilizing crypto platforms and payment networks linked to Russia",
+    "7/10 🔄 Exchange updates\n• Upbit: Flagged Zero Gravity (0G) as investment-caution and suspended deposits due to supply concerns on Nov 24\n• Upbit: Listed Rocket Pool (RPL), Acurast (ACU), and deBridge (DBR) in BTC/USDT and Orochi Network (ON) on Nov 24",
+    "8/10 🔄 Exchange updates\n• Bithumb: Listed Orochi Network (ON), Sanctum (SANC), and Subsquid (SQD) in KRW markets on November 24",
+    "9/10 📅 Calendar, next 7 days (UTC)\n• Tue Nov 24, $MON unlock: 16.61B MON ($218M, 32.37% of released supply)\n• Sat Nov 28, Binance hosts Binance Blockchain Week in Bangkok\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%",
+    "10/10 Follow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-24-evening",
+   "at": "2026-11-24T21:33:27.814Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "US spot Bitcoin and Ether ETFs log $613.9M and $114.2M in daily net outflows",
+     "why": "Weekly Bitcoin ETF outflows reach $2.37B as spot BTC prices test sub-$60,000 levels amid market stress",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2125225630413603315"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "CFTC allows exchanges to use BTC, ETH, and stablecoins for financial resource requirements",
+     "why": "Finalized framework allows regulated derivatives venues to hold crypto assets as core operating reserves",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/CoinDesk/status/2125161454722510901",
+      "https://x.com/Cointelegraph/status/2125233269444895127"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Fidelity adds AAVE, LINK, and UNI to crypto trading platform and retirement accounts",
+     "why": "Broadens institutional and retail investor access to major DeFi tokens across Fidelity platform with $7.8T AUM",
+     "assets": [
+      "AAVE",
+      "LINK",
+      "UNI"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125263411713908840",
+      "https://x.com/WatcherGuru/status/2125273299227910649"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "Bitcoin hashrate drops 8% YoY in first annual contraction since China 2021 mining ban",
+     "why": "Deteriorating mining profitability and all-time low hashprice force miners to shut down hardware",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125250592385687602",
+      "https://x.com/WuBlockchain/status/2125257128931963200"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "South Korea plans to lift 2017 ICO ban under new FSC white paper filing rules",
+     "why": "Reopens domestic crypto token issuers to capital raising pending final parliamentary approval",
+     "assets": [],
+     "sources": [
+      "https://x.com/CoinDesk/status/2125244883686351311"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "BlackRock launches retail tokenized money market fund in Hong Kong with $100M AUM",
+     "why": "Establishes first CNAV tokenized money market fund available to retail investors in Hong Kong",
+     "assets": [],
+     "sources": [
+      "https://x.com/CoinDesk/status/2125290775357342007"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "Binance",
+     "update": "Integrates Cboe real-time S&P 500, Dow Jones, and Nasdaq-100 market benchmark data"
+    },
+    {
+     "exchange": "Bybit",
+     "update": "Reduces WSOT 2026 competition trading volume requirements by up to 90% through Dec 2"
+    }
+   ],
+   "posts": [
+    "Evening Brief · Tue Nov 24\n\n$BTC 59,858 🔴 −2.5%\n$ETH 1,679 🔴 −2.6%\n$SOL 69.43 🔴 −4.3%\n$BNB 549.34 🔴 −1.6%\n$XRP 0.9218 🔴 −2.0%\n\nThread 🧵👇",
+    "2/10 📊 Top-50 movers, 24h\n\n🟢 Up: $XMR +0.8% · $PEPE +0.3% · $JST +0.2%\n🔴 Down: $PEARL −22.9% · $PIEVERSE −15.0% · $MNT −10.2%\n\nBreadth: 4/50 green",
+    "3/10 📉 US spot Bitcoin and Ether ETFs log $613.9M and $114.2M in daily net outflows\n\nWhy it matters: Weekly Bitcoin ETF outflows reach $2.37B as spot BTC prices test sub-$60,000 levels amid market stress\nAssets: $BTC, $ETH",
+    "4/10 🏛️ CFTC allows exchanges to use BTC, ETH, and stablecoins for financial resource requirements\n\nWhy it matters: Finalized framework allows regulated derivatives venues to hold crypto assets as core operating reserves\nAssets: $BTC, $ETH",
+    "5/10 🏦 Fidelity adds AAVE, LINK, and UNI to crypto trading platform and retirement accounts\n\nWhy it matters: Broadens institutional and retail investor access to major DeFi tokens across Fidelity platform with $7.8T AUM\nAssets: $AAVE, $LINK, $UNI",
+    "6/10 🔗 Bitcoin hashrate drops 8% YoY in first annual contraction since China 2021 mining ban\n\nWhy it matters: Deteriorating mining profitability and all-time low hashprice force miners to shut down hardware\nAssets: $BTC",
+    "7/10 🏛️ South Korea plans to lift 2017 ICO ban under new FSC white paper filing rules\n\nWhy it matters: Reopens domestic crypto token issuers to capital raising pending final parliamentary approval",
+    "8/10 🏦 BlackRock launches retail tokenized money market fund in Hong Kong with $100M AUM\n\nWhy it matters: Establishes first CNAV tokenized money market fund available to retail investors in Hong Kong",
+    "9/10 🔄 Exchange updates\n• Binance: Integrates Cboe real-time S&P 500, Dow Jones, and Nasdaq-100 market benchmark data\n• Bybit: Reduces WSOT 2026 competition trading volume requirements by up to 90% through Dec 2",
+    "10/10 Follow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-25-morning",
+   "at": "2026-11-25T07:34:24.381Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "US spot Bitcoin ETFs log record $4.94B monthly net outflows in November",
+     "why": "Largest monthly exit since January launch reflects persistent institutional selling pressure",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125492363275436122"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Fidelity Crypto adds AAVE, LINK, and UNI spot trading for US users",
+     "why": "Expands retail and IRA trading support to eight assets, broadening institutional access to DeFi",
+     "assets": [
+      "AAVE",
+      "LINK",
+      "UNI"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125416874615972189"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "Tether reissues $1.2B in frozen USDT while charging 20% fee to hack victims",
+     "why": "Details Tether legal risk management and fee structures for recovering frozen assets post-exploit",
+     "assets": [
+      "USDT"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125489963815108837"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "SEC grants no-action letter to biotech platform Molecule for token sales",
+     "why": "Establishes a regulatory precedent allowing DeSci platforms to sell tokens without SEC registration",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125386668995756086"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Moscow Exchange to launch BTC, ETH, and USDT trading on Dec 1",
+     "why": "Opens regulated Russian exchange access to crypto under an annual intermediary trading limit",
+     "assets": [
+      "BTC",
+      "ETH",
+      "USDT"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125449510851952682"
+     ]
+    },
+    {
+     "category": "security",
+     "headline": "US Treasury unit FinCEN takes systems offline following cyberattack",
+     "why": "Breach disrupts critical US financial crimes enforcement infrastructure amid government cyber incidents",
+     "assets": [],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2125433796786860444",
+      "https://x.com/Cointelegraph/status/2125438553958039905"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "Binance",
+     "update": "Reduced US stock trading spreads for VIP tiers from 0.05% down to 0.01%"
+    },
+    {
+     "exchange": "Bybit",
+     "update": "Zero maker fees on GHS P2P trading pairs for eligible users for three months"
+    }
+   ],
+   "posts": [
+    "Morning Brief · Wed Nov 25\n\n$BTC 58,962 🔴 −2.3%\n$ETH 1,653 🔴 −2.5%\n$SOL 68.46 🔴 −4.4%\n$BNB 541.25 🔴 −1.9%\n$XRP 0.9185 🔴 −2.7%\n\nThread 🧵👇",
+    "2/10 📉 US spot Bitcoin ETFs log record $4.94B monthly net outflows in November\n\nWhy it matters: Largest monthly exit since January launch reflects persistent institutional selling pressure\nAssets: $BTC",
+    "3/10 🏦 Fidelity Crypto adds AAVE, LINK, and UNI spot trading for US users\n\nWhy it matters: Expands retail and IRA trading support to eight assets, broadening institutional access to DeFi\nAssets: $AAVE, $LINK, $UNI",
+    "4/10 🔗 Tether reissues $1.2B in frozen USDT while charging 20% fee to hack victims\n\nWhy it matters: Details Tether legal risk management and fee structures for recovering frozen assets post-exploit\nAssets: $USDT",
+    "5/10 🏛️ SEC grants no-action letter to biotech platform Molecule for token sales\n\nWhy it matters: Establishes a regulatory precedent allowing DeSci platforms to sell tokens without SEC registration",
+    "6/10 🏦 Moscow Exchange to launch BTC, ETH, and USDT trading on Dec 1\n\nWhy it matters: Opens regulated Russian exchange access to crypto under an annual intermediary trading limit\nAssets: $BTC, $ETH, $USDT",
+    "7/10 ⚠️ US Treasury unit FinCEN takes systems offline following cyberattack\n\nWhy it matters: Breach disrupts critical US financial crimes enforcement infrastructure amid government cyber incidents",
+    "8/10 🔄 Exchange updates\n• Binance: Reduced US stock trading spreads for VIP tiers from 0.05% down to 0.01%\n• Bybit: Zero maker fees on GHS P2P trading pairs for eligible users for three months",
+    "9/10 📅 Calendar, next 7 days (UTC)\n• Sat Nov 28, Binance hosts Binance Blockchain Week in Bangkok\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%\n• Tue Dec 1, ChatT messaging app beta test launch on ICP cloud engines",
+    "10/10 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, Moscow Exchange crypto trading launch with 22% VAT on USDT\n• Tue Dec 1, MOEX crypto trading launch for BTC, ETH, and USDT\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-25-evening",
+   "at": "2026-11-25T21:38:55.612Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "Bitcoin drops below $58K as US spot BTC ETFs record $232M net outflows and 6-day streak",
+     "why": "Institutional selling and persistent ETF redemptions pressure BTC and broader crypto market structure",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125506579441340559",
+      "https://x.com/DeItaone/status/2125551720788787507",
+      "https://x.com/lookonchain/status/2125585907910852843"
+     ]
+    },
+    {
+     "category": "macro",
+     "headline": "US core PCE inflation rises to 3.3% in October and Q3 GDP is revised to 4.3%",
+     "why": "Hotter-than-expected inflation data drives December Fed rate hike odds to 93% and triggers risk-off selloff",
+     "assets": [],
+     "sources": [
+      "https://x.com/DeItaone/status/2125583280409817288",
+      "https://x.com/Cointelegraph/status/2125583963112808571",
+      "https://x.com/DeItaone/status/2125584140900683877",
+      "https://x.com/WatcherGuru/status/2125654321060602364"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "Ukraine parliament passes bill to legalize crypto with licensing and tax framework",
+     "why": "Establishes formal legal status, an 18% net profit income tax, and preferential 5% rate through 2028",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125545361250852872",
+      "https://x.com/WatcherGuru/status/2125585930048381038",
+      "https://x.com/CoinDesk/status/2125595173170139195"
+     ]
+    },
+    {
+     "category": "security",
+     "headline": "Bithumb reveals October breach exposed ID documents, bank accounts, and wallet addresses",
+     "why": "Deepened probe uncovers wider compromise of sensitive user information over a two-week period",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125565334694359533",
+      "https://x.com/CoinDesk/status/2125610236425691366"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Fidelity files S-1 registration statement with SEC for a Chainlink fund",
+     "why": "Expands mainstream regulated investment product access for LINK",
+     "assets": [
+      "LINK"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125685876285956544"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "binance",
+     "update": "Listed bStocks pairs ARTYB/USDT, FRHCB/USDT, IBITB/USDT, IGVB/USDT and SOXXB/USDT on Nov 25"
+    }
+   ],
+   "posts": [
+    "Evening Brief · Wed Nov 25\n\n$BTC 60,343 🟢 +0.9%\n$ETH 1,690 🟢 +0.7%\n$SOL 70.69 🟢 +1.8%\n$BNB 554.83 🟢 +1.0%\n$XRP 0.9456 🟢 +2.6%\n\nThread 🧵👇",
+    "2/8 📊 Top-50 movers, 24h\n\n🟢 Up: $PIEVERSE +21.0% · $VVV +17.5% · $PEARL +9.4%\n🔴 Down: $TRX −1.5% · $QNT −0.8% · $ATOM −0.8%\n\nBreadth: 44/50 green",
+    "3/8 📉 Bitcoin drops below $58K as US spot BTC ETFs record $232M net outflows and 6-day streak\n\nWhy it matters: Institutional selling and persistent ETF redemptions pressure BTC and broader crypto market structure\nAssets: $BTC, $ETH",
+    "4/8 🌍 US core PCE inflation rises to 3.3% in October and Q3 GDP is revised to 4.3%\n\nWhy it matters: Hotter-than-expected inflation data drives December Fed rate hike odds to 93% and triggers risk-off selloff",
+    "5/8 🏛️ Ukraine parliament passes bill to legalize crypto with licensing and tax framework\n\nWhy it matters: Establishes formal legal status, an 18% net profit income tax, and preferential 5% rate through 2028",
+    "6/8 ⚠️ Bithumb reveals October breach exposed ID documents, bank accounts, and wallet addresses\n\nWhy it matters: Deepened probe uncovers wider compromise of sensitive user information over a two-week period",
+    "7/8 🏦 Fidelity files S-1 registration statement with SEC for a Chainlink fund\n\nWhy it matters: Expands mainstream regulated investment product access for LINK\nAssets: $LINK",
+    "8/8 🔄 Exchange updates\n• binance: Listed bStocks pairs ARTYB/USDT, FRHCB/USDT, IBITB/USDT, IGVB/USDT and SOXXB/USDT on Nov 25\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-26-morning",
+   "at": "2026-11-26T07:31:55.704Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "US spot Bitcoin and Ether ETFs record $522M in net outflows on Nov 25",
+     "why": "Reflects heavy institutional capital withdrawal led by BlackRock products amid ongoing market pressure",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125822054838747269"
+     ]
+    },
+    {
+     "category": "macro",
+     "headline": "Bank of Korea hikes benchmark rate by 25 bps to 3.25% in a surprise move",
+     "why": "Tightening monetary conditions in major Asian economies impact global risk asset liquidity",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125790566168293716"
+     ]
+    },
+    {
+     "category": "inflows",
+     "headline": "Fidelity files S-1 registration statement with SEC for spot Chainlink ETF",
+     "why": "Expands institutional access for LINK under Nasdaq ticker FLNK, joining existing filings",
+     "assets": [
+      "LINK"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125741550671966256",
+      "https://x.com/WuBlockchain/status/2125750826216169979"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "Senate Democrats urge SEC to scrap Regulation Crypto Assets rule and exemptions",
+     "why": "Regulatory pushback creates friction for tokenized securities platforms and retail crypto offerings",
+     "assets": [],
+     "sources": [
+      "https://x.com/EleanorTerrett/status/2125741490236199385",
+      "https://x.com/Cointelegraph/status/2125771733567168963"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "Stablecoin supply drops $10.7B in sharpest 18-day decline since Terra collapse",
+     "why": "Massive liquidity contraction points to reduced buying power for digital assets across markets",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125848255712088564"
+     ]
+    }
+   ],
+   "exchangeUpdates": [],
+   "posts": [
+    "Morning Brief · Thu Nov 26\n\n$BTC 60,511 🟢 +2.6%\n$ETH 1,689 🟢 +2.1%\n$SOL 70.92 🟢 +3.6%\n$BNB 554.57 🟢 +2.4%\n$XRP 0.9504 🟢 +3.5%\n\nThread 🧵👇",
+    "2/9 📉 US spot Bitcoin and Ether ETFs record $522M in net outflows on Nov 25\n\nWhy it matters: Reflects heavy institutional capital withdrawal led by BlackRock products amid ongoing market pressure\nAssets: $BTC, $ETH",
+    "3/9 🌍 Bank of Korea hikes benchmark rate by 25 bps to 3.25% in a surprise move\n\nWhy it matters: Tightening monetary conditions in major Asian economies impact global risk asset liquidity",
+    "4/9 📈 Fidelity files S-1 registration statement with SEC for spot Chainlink ETF\n\nWhy it matters: Expands institutional access for LINK under Nasdaq ticker FLNK, joining existing filings\nAssets: $LINK",
+    "5/9 🏛️ Senate Democrats urge SEC to scrap Regulation Crypto Assets rule and exemptions\n\nWhy it matters: Regulatory pushback creates friction for tokenized securities platforms and retail crypto offerings",
+    "6/9 🔗 Stablecoin supply drops $10.7B in sharpest 18-day decline since Terra collapse\n\nWhy it matters: Massive liquidity contraction points to reduced buying power for digital assets across markets\nAssets: $BTC",
+    "7/9 📅 Calendar, next 7 days (UTC)\n• Sat Nov 28, Binance hosts Binance Blockchain Week in Bangkok\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%\n• Tue Dec 1, ChatT messaging app beta test launch on ICP cloud engines",
+    "8/9 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, Moscow Exchange crypto trading launch with 22% VAT on USDT\n• Tue Dec 1, $HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index",
+    "9/9 Follow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-26-evening",
+   "at": "2026-11-26T21:34:05.431Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "US spot BTC ETFs saw $352.66M in net outflows and ETH ETFs lost $73.16M on Nov 26",
+     "why": "Continuous ETF redemptions pressure spot prices and signal ongoing institutional risk aversion",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125867322287984971",
+      "https://x.com/lookonchain/status/2125943913869680792"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "JPMorgan notes Strategy mNAV hit a record low of 0.88x, signaling bitcoin market capitulation",
+     "why": "Discount to NAV indicates severe distress and liquidation pressures across corporate treasury holders",
+     "assets": [
+      "BTC",
+      "MSTR"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2125995644162810148",
+      "https://x.com/Cointelegraph/status/2126018317651440085"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "USDT supply shrank by $8.1 billion over the past 60 days, marking its largest drop since August 2022",
+     "why": "A shrinking stablecoin supply reflects capital leaving the crypto ecosystem and reduced liquidity",
+     "assets": [
+      "USDT"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126048514643796429"
+     ]
+    },
+    {
+     "category": "security",
+     "headline": "Standard Chartered crypto custody unit Zodia Custody suffers security breach exposing client data",
+     "why": "Data exposures at tier-1 institutional custodians raise operational risk concerns for enterprise funds",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125907699221074228",
+      "https://x.com/WuBlockchain/status/2125908030500028805",
+      "https://x.com/CoinDesk/status/2125953076419023224"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "US Senators Warren and Van Hollen demand SEC withdraw crypto offering rules and tokenized stock exemption",
+     "why": "Political pressure on regulatory exemptions creates persistent uncertainty for tokenized real-world assets",
+     "assets": [],
+     "sources": [
+      "https://x.com/EleanorTerrett/status/2125958459338129611",
+      "https://x.com/CoinDesk/status/2125964313647067250"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Switzerland approves its first spot Bitcoin ETF on SIX Swiss Exchange trading under ticker BBIT",
+     "why": "Expansion of regulated European spot vehicles offers new direct fiat and institutional access channels",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2125900267585466874",
+      "https://x.com/CoinDesk/status/2125908934401708095",
+      "https://x.com/WatcherGuru/status/2125933915076743212"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "okx",
+     "update": "Added Simple Earn support for tokenized stocks including xNVDA, xGOOGL, and xQQQ with hourly returns"
+    }
+   ],
+   "posts": [
+    "Evening Brief · Thu Nov 26\n\n$BTC 60,820 🟢 +0.8%\n$ETH 1,703 🟢 +0.8%\n$SOL 71.49 🟢 +1.1%\n$BNB 555.86 🟢 +0.2%\n$XRP 0.9517 🟢 +0.6%\n\nThread 🧵👇",
+    "2/9 📊 Top-50 movers, 24h\n\n🟢 Up: $SKY +12.1% · $PIEVERSE +7.1% · $HBAR +5.4%\n🔴 Down: $XMR −13.6% · $ZEC −6.1% · $VVV −5.5%\n\nBreadth: 41/50 green",
+    "3/9 📉 US spot BTC ETFs saw $352.66M in net outflows and ETH ETFs lost $73.16M on Nov 26\n\nWhy it matters: Continuous ETF redemptions pressure spot prices and signal ongoing institutional risk aversion\nAssets: $BTC, $ETH",
+    "4/9 🏦 JPMorgan notes Strategy mNAV hit a record low of 0.88x, signaling bitcoin market capitulation\n\nWhy it matters: Discount to NAV indicates severe distress and liquidation pressures across corporate treasury holders\nAssets: $BTC, $MSTR",
+    "5/9 📉 USDT supply shrank by $8.1 billion over the past 60 days, marking its largest drop since August 2022\n\nWhy it matters: A shrinking stablecoin supply reflects capital leaving the crypto ecosystem and reduced liquidity\nAssets: $USDT",
+    "6/9 ⚠️ Standard Chartered crypto custody unit Zodia Custody suffers security breach exposing client data\n\nWhy it matters: Data exposures at tier-1 institutional custodians raise operational risk concerns for enterprise funds",
+    "7/9 🏛️ US Senators Warren and Van Hollen demand SEC withdraw crypto offering rules and tokenized stock exemption\n\nWhy it matters: Political pressure on regulatory exemptions creates persistent uncertainty for tokenized real-world assets",
+    "8/9 🏦 Switzerland approves its first spot Bitcoin ETF on SIX Swiss Exchange trading under ticker BBIT\n\nWhy it matters: Expansion of regulated European spot vehicles offers new direct fiat and institutional access channels\nAssets: $BTC",
+    "9/9 🔄 Exchange updates\n• okx: Added Simple Earn support for tokenized stocks including xNVDA, xGOOGL, and xQQQ with hourly returns\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-27-morning",
+   "at": "2026-11-27T07:33:38.718Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "institutional",
+     "headline": "Abraxas Capital accumulates 21,520 BTC worth $1.285B in one week",
+     "why": "Heavy institutional spot accumulation provides price support around the $59,739 cost basis",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2126122724439490995"
+     ]
+    },
+    {
+     "category": "security",
+     "headline": "Binance fully restores withdrawals following security incident",
+     "why": "Restores exchange operations following exploit while tracking over $600M in funds moved via THORChain",
+     "assets": [
+      "BNB",
+      "RUNE"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126091153506210298",
+      "https://x.com/WuBlockchain/status/2126159569328189914"
+     ]
+    },
+    {
+     "category": "upgrade",
+     "headline": "BNB Chain releases L1 litepaper targeting HFT and AI agents",
+     "why": "Expands infrastructure for high-frequency trading while retaining BNB as native token",
+     "assets": [
+      "BNB"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2126179706362028519"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "Japan FSA considers strict limits on DeFi and self-custodial wallets",
+     "why": "Signals potential regulatory restrictions on non-compliant DeFi platforms lacking AML controls",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126179259731374508"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "EU proposes adding Kyrgyzstan to crypto sanctions list",
+     "why": "Aims to block European operators from transacting with Kyrgyz crypto entities used for sanctions evasion",
+     "assets": [],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2126139015254659563"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "Bitcoin network experiences 98-minute block gap, longest since July",
+     "why": "Statistical block variance temporarily delayed transaction processing across the network",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126118875536203863"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "KuCoin",
+     "update": "Delisting Monero (XMR) on Nov 30, 2026 ahead of upcoming EU regulatory restrictions"
+    }
+   ],
+   "posts": [
+    "Morning Brief · Fri Nov 27\n\n$BTC 61,755 🟢 +2.1%\n$ETH 1,733 🟢 +2.6%\n$SOL 72.87 🟢 +2.7%\n$BNB 565.48 🟢 +2.0%\n$XRP 0.9753 🟢 +2.6%\n\nThread 🧵👇",
+    "2/12 🏦 Abraxas Capital accumulates 21,520 BTC worth $1.285B in one week\n\nWhy it matters: Heavy institutional spot accumulation provides price support around the $59,739 cost basis\nAssets: $BTC",
+    "3/12 ⚠️ Binance fully restores withdrawals following security incident\n\nWhy it matters: Restores exchange operations following exploit while tracking over $600M in funds moved via THORChain\nAssets: $BNB, $RUNE",
+    "4/12 ⚙️ BNB Chain releases L1 litepaper targeting HFT and AI agents\n\nWhy it matters: Expands infrastructure for high-frequency trading while retaining BNB as native token\nAssets: $BNB",
+    "5/12 🏛️ Japan FSA considers strict limits on DeFi and self-custodial wallets\n\nWhy it matters: Signals potential regulatory restrictions on non-compliant DeFi platforms lacking AML controls",
+    "6/12 🏛️ EU proposes adding Kyrgyzstan to crypto sanctions list\n\nWhy it matters: Aims to block European operators from transacting with Kyrgyz crypto entities used for sanctions evasion",
+    "7/12 🔗 Bitcoin network experiences 98-minute block gap, longest since July\n\nWhy it matters: Statistical block variance temporarily delayed transaction processing across the network\nAssets: $BTC",
+    "8/12 🔄 Exchange updates\n• KuCoin: Delisting Monero (XMR) on Nov 30, 2026 ahead of upcoming EU regulatory restrictions",
+    "9/12 📅 Calendar, next 7 days (UTC)\n• Sat Nov 28, Binance hosts Binance Blockchain Week in Bangkok\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%\n• Mon Nov 30, $XMR delisting on KuCoin",
+    "10/12 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, ChatT messaging app beta test launch on ICP cloud engines\n• Tue Dec 1, Moscow Exchange crypto trading launch with 22% VAT on USDT",
+    "11/12 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, $HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index\n• Thu Dec 3, $NVDA Jensen Huang testimony before U.S. Senate Banking Committee",
+    "12/12 Follow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-27-evening",
+   "at": "2026-11-27T21:33:08.796Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "institutional",
+     "headline": "Franklin Templeton to add HYPE to Crypto Index ETF as 8th asset",
+     "why": "Expands institutional exposure to Hyperliquid following SEC filing",
+     "assets": [
+      "HYPE"
+     ],
+     "sources": [
+      "https://x.com/EleanorTerrett/status/2126341257710453038"
+     ]
+    },
+    {
+     "category": "security",
+     "headline": "Binance lifts all withdrawal suspensions following $6.3B asset recovery",
+     "why": "Resolves month-long operational restrictions after historic exchange exploit",
+     "assets": [
+      "BNB"
+     ],
+     "sources": [
+      "https://x.com/CoinDesk/status/2126279188470522141"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Malaysia approves first spot Bitcoin ETF featuring Shariah compliance",
+     "why": "Opens regulated Bitcoin investment options for Islamic financial markets starting Dec 2",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126370750412071199"
+     ]
+    },
+    {
+     "category": "upgrade",
+     "headline": "XRP Ledger lending protocol reaches 28 of 29 required validator votes",
+     "why": "Approaching threshold to activate native lending vaults on Dec 9",
+     "assets": [
+      "XRP"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126229568725881045",
+      "https://x.com/CoinDesk/status/2126264112040558944"
+     ]
+    },
+    {
+     "category": "upgrade",
+     "headline": "BNB Chain unveils Layer 1 architecture targeting 100,000 TPS",
+     "why": "Introduces 200ms block times and native privacy features while retaining BNB",
+     "assets": [
+      "BNB"
+     ],
+     "sources": [
+      "https://x.com/CoinDesk/status/2126312845943919046"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Aon settles first stablecoin insurance premiums on Solana",
+     "why": "Marks initial public blockchain adoption by major global insurance broker",
+     "assets": [
+      "SOL"
+     ],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2126251286928736504",
+      "https://x.com/Cointelegraph/status/2126255055259181441"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "KuCoin",
+     "update": "Delist all Monero (XMR) spot trading pairs on Nov 30, 2026; withdrawals close Dec 31"
+    }
+   ],
+   "posts": [
+    "Evening Brief · Fri Nov 27\n\n$BTC 59,783 🔴 −1.7%\n$ETH 1,666 🔴 −2.2%\n$SOL 71.85 🟢 +0.5%\n$BNB 553.16 🔴 −0.5%\n$XRP 0.9479 🔴 −0.4%\n\nThread 🧵👇",
+    "2/10 📊 Top-50 movers, 24h\n\n🟢 Up: $SKY +14.4% · $RENDER +5.0% · $LIT +4.5%\n🔴 Down: $WLFI −13.9% · $XMR −10.5% · $MNT −2.6%\n\nBreadth: 26/50 green",
+    "3/10 🏦 Franklin Templeton to add HYPE to Crypto Index ETF as 8th asset\n\nWhy it matters: Expands institutional exposure to Hyperliquid following SEC filing\nAssets: $HYPE",
+    "4/10 ⚠️ Binance lifts all withdrawal suspensions following $6.3B asset recovery\n\nWhy it matters: Resolves month-long operational restrictions after historic exchange exploit\nAssets: $BNB",
+    "5/10 🏦 Malaysia approves first spot Bitcoin ETF featuring Shariah compliance\n\nWhy it matters: Opens regulated Bitcoin investment options for Islamic financial markets starting Dec 2\nAssets: $BTC",
+    "6/10 ⚙️ XRP Ledger lending protocol reaches 28 of 29 required validator votes\n\nWhy it matters: Approaching threshold to activate native lending vaults on Dec 9\nAssets: $XRP",
+    "7/10 ⚙️ BNB Chain unveils Layer 1 architecture targeting 100,000 TPS\n\nWhy it matters: Introduces 200ms block times and native privacy features while retaining BNB\nAssets: $BNB",
+    "8/10 🏦 Aon settles first stablecoin insurance premiums on Solana\n\nWhy it matters: Marks initial public blockchain adoption by major global insurance broker\nAssets: $SOL",
+    "9/10 🔄 Exchange updates\n• KuCoin: Delist all Monero (XMR) spot trading pairs on Nov 30, 2026; withdrawals close Dec 31",
+    "10/10 📅 Tomorrow, Sat Nov 28 (UTC)\n• Binance hosts Binance Blockchain Week in Bangkok\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-28-morning",
+   "at": "2026-11-28T07:32:04.299Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "US spot BTC and ETH ETFs record $389M and $69.3M in net daily outflows",
+     "why": "BTC ETFs mark 8 straight days of net outflows led by BlackRock IBIT ($327M), while ETH ETFs reach 10 days",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2126547580075323701"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "WLFI crashes 59% following $20M ETH treasury sale and USD1 stablecoin depeg",
+     "why": "World Liberty Financial treasury sold 10,600 ETH and 1,378 mETH before WLFI fell to $0.0158 and USD1 depegged",
+     "assets": [
+      "WLFI",
+      "ETH",
+      "USD1"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2126493856640413993",
+      "https://x.com/WatcherGuru/status/2126548562288971955",
+      "https://x.com/Cointelegraph/status/2126550720837042643",
+      "https://x.com/WuBlockchain/status/2126560570967228818",
+      "https://x.com/WatcherGuru/status/2126577684033556904"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "Crypto liquidations hit $407M in 24 hours as BTC drops below $59,000",
+     "why": "Long position wipeouts reach $314M amid four consecutive weeks of heavy market selling volume",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126466162594582707",
+      "https://x.com/Cointelegraph/status/2126556782478659982"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Halogen Capital to launch world's first Shariah-compliant Bitcoin ETF on Dec 2",
+     "why": "Spot BTC fund will list on Bursa Malaysia's Main Market, tracking the FTSE Bitcoin Index in MYR and USD",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2126510591653421394"
+     ]
+    },
+    {
+     "category": "macro",
+     "headline": "US regulators close $6B United Fidelity Bank in largest banking failure since April 2024",
+     "why": "First Citizens assumes all deposits and assets of the Indiana-based lender following regulatory intervention",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126534126991761683",
+      "https://x.com/WatcherGuru/status/2126553822302794050"
+     ]
+    },
+    {
+     "category": "exchange",
+     "headline": "Binance receives in-principle approval to establish Asia hub and regulated operations in Bhutan",
+     "why": "Partnership with Gelephu Mindfulness City sets up regulated digital asset infrastructure in South Asia",
+     "assets": [],
+     "sources": [
+      "https://x.com/binance/status/2126541221937971514",
+      "https://x.com/Cointelegraph/status/2126541687635792070"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "OKX",
+     "update": "Launches OKXICE Tokenized Securities Venue and 24/7 equity and commodity perps in Australia"
+    },
+    {
+     "exchange": "Binance",
+     "update": "Adjusts holdings balance within SAFU (Secure Asset Fund for Users)"
+    }
+   ],
+   "posts": [
+    "Morning Brief · Sat Nov 28\n\n$BTC 59,645 🔴 −3.4%\n$ETH 1,653 🔴 −4.6%\n$SOL 71.05 🔴 −2.5%\n$BNB 550.57 🔴 −2.7%\n$XRP 0.9434 🔴 −3.3%\n\nThread 🧵👇",
+    "2/12 📉 US spot BTC and ETH ETFs record $389M and $69.3M in net daily outflows\n\nWhy it matters: BTC ETFs mark 8 straight days of net outflows led by BlackRock IBIT ($327M), while ETH ETFs reach 10 days\nAssets: $BTC, $ETH",
+    "3/12 📉 WLFI crashes 59% following $20M ETH treasury sale and USD1 stablecoin depeg\n\nWhy it matters: World Liberty Financial treasury sold 10,600 ETH and 1,378 mETH before WLFI fell to $0.0158 and USD1 depegged\nAssets: $WLFI, $ETH, $USD1",
+    "4/12 📉 Crypto liquidations hit $407M in 24 hours as BTC drops below $59,000\n\nWhy it matters: Long position wipeouts reach $314M amid four consecutive weeks of heavy market selling volume\nAssets: $BTC",
+    "5/12 🏦 Halogen Capital to launch world's first Shariah-compliant Bitcoin ETF on Dec 2\n\nWhy it matters: Spot BTC fund will list on Bursa Malaysia's Main Market, tracking the FTSE Bitcoin Index in MYR and USD\nAssets: $BTC",
+    "6/12 🌍 US regulators close $6B United Fidelity Bank in largest banking failure since April 2024\n\nWhy it matters: First Citizens assumes all deposits and assets of the Indiana-based lender following regulatory intervention",
+    "7/12 🔄 Binance receives in-principle approval to establish Asia hub and regulated operations in Bhutan\n\nWhy it matters: Partnership with Gelephu Mindfulness City sets up regulated digital asset infrastructure in South Asia",
+    "8/12 🔄 Exchange updates\n• OKX: Launches OKXICE Tokenized Securities Venue and 24/7 equity and commodity perps in Australia\n• Binance: Adjusts holdings balance within SAFU (Secure Asset Fund for Users)",
+    "9/12 📅 Calendar, next 7 days (UTC)\n• Sat Nov 28, Binance hosts Binance Blockchain Week in Bangkok\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%\n• Mon Nov 30, $XMR delisting on KuCoin",
+    "10/12 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, ChatT messaging app beta test launch on ICP cloud engines\n• Tue Dec 1, Moscow Exchange crypto trading launch with 22% VAT on USDT",
+    "11/12 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, $HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index\n• Tue Dec 1, HYPE planned inclusion into Franklin Crypto Index ETF\n• Wed Dec 2, BTC Shariah-compliant spot ETF debut in Malaysia",
+    "12/12 📅 Calendar, next 7 days (UTC)\n• Wed Dec 2, BTC: Halogen Shariah Bitcoin ETF lists on Bursa Malaysia\n• Thu Dec 3, $NVDA Jensen Huang testimony before U.S. Senate Banking Committee\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-28-evening",
+   "at": "2026-11-28T21:34:34.725Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "WLFI plunges 50% overnight as Binance settles perps and USD1 depegs to $0.94",
+     "why": "Triggers liquidations, Justin Sun fraud allegations, and $43.26M arbitrage by Jump Crypto",
+     "assets": [
+      "WLFI",
+      "USD1"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2126579948244869339",
+      "https://x.com/WatcherGuru/status/2126582764484899327",
+      "https://x.com/binance/status/2126684526504235091",
+      "https://x.com/WatcherGuru/status/2126707472790700350",
+      "https://x.com/DeItaone/status/2126733270259823013",
+      "https://x.com/Cointelegraph/status/2126746755244978229"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "Bitcoin Fear and Greed Index drops to 10 as miner shutoffs accelerate",
+     "why": "Deteriorating profitability forces miners like CryptoStar to halt hardware and pivot to AI",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126602157457625375",
+      "https://x.com/WatcherGuru/status/2126724155274125427",
+      "https://x.com/Cointelegraph/status/2126745509465346207"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "US Senate panels schedule votes on SEC and CFTC commissioner nominees",
+     "why": "Advances key leadership appointments across major US financial regulatory agencies",
+     "assets": [],
+     "sources": [
+      "https://x.com/EleanorTerrett/status/2126772710550163459"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "Fidelity spot Bitcoin ETF records $20.8 million in net outflows",
+     "why": "Signals persistent institutional sell pressure in US spot ETF products",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126586705352282478"
+     ]
+    },
+    {
+     "category": "other",
+     "headline": "CZ considers legal action against Netflix over FTX series portrayal",
+     "why": "Binance founder alleges defamation in how the docuseries depicts him versus SBF",
+     "assets": [],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2126711258695245952",
+      "https://x.com/Cointelegraph/status/2126722993342595108"
+     ]
+    }
+   ],
+   "exchangeUpdates": [],
+   "posts": [
+    "Evening Brief · Sat Nov 28\n\n$BTC 59,275 🔴 −0.8%\n$ETH 1,644 🔴 −1.3%\n$SOL 70.26 🔴 −2.2%\n$BNB 550.33 🔴 −0.5%\n$XRP 0.9352 🔴 −1.3%\n\nThread 🧵👇",
+    "2/7 📊 Top-50 movers, 24h\n\n🟢 Up: $BTW +9.2% · $MNT +5.5% · $XMR +4.3%\n🔴 Down: $WLFI −53.4% · $SKY −11.3% · $RENDER −6.5%\n\nBreadth: 6/50 green",
+    "3/7 📉 WLFI plunges 50% overnight as Binance settles perps and USD1 depegs to $0.94\n\nWhy it matters: Triggers liquidations, Justin Sun fraud allegations, and $43.26M arbitrage by Jump Crypto\nAssets: $WLFI, $USD1",
+    "4/7 🔗 Bitcoin Fear and Greed Index drops to 10 as miner shutoffs accelerate\n\nWhy it matters: Deteriorating profitability forces miners like CryptoStar to halt hardware and pivot to AI\nAssets: $BTC",
+    "5/7 🏛️ US Senate panels schedule votes on SEC and CFTC commissioner nominees\n\nWhy it matters: Advances key leadership appointments across major US financial regulatory agencies",
+    "6/7 📉 Fidelity spot Bitcoin ETF records $20.8 million in net outflows\n\nWhy it matters: Signals persistent institutional sell pressure in US spot ETF products\nAssets: $BTC",
+    "7/7 ▪️ CZ considers legal action against Netflix over FTX series portrayal\n\nWhy it matters: Binance founder alleges defamation in how the docuseries depicts him versus SBF\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-29-morning",
+   "at": "2026-11-29T07:33:31.107Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "security",
+     "headline": "IBS exploited on BNB Chain for $5.7M USDT following token minting attack",
+     "why": "Protocol token dropped 100% after hacker minted 1B tokens and dumped them for USDT",
+     "assets": [
+      "USDT"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2126911541073363403",
+      "https://x.com/PeckShieldAlert/status/2126937785773039745"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "World Liberty Financial sells ETH treasury to pay debt as USD1 briefly depegs to $0.94",
+     "why": "WLFI lowered liquidation price by 70% to pay debt, while USD1 lost peg on $24.6M Dolomite withdrawals",
+     "assets": [
+      "WLFI",
+      "ETH",
+      "USD1"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126828607209173111",
+      "https://x.com/EleanorTerrett/status/2126852195165372739",
+      "https://x.com/WuBlockchain/status/2126871663488987320"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Russian VC Vitaly Bezrodnykh holds multibillion-dollar Tether stake, FT reports",
+     "why": "Secret ownership stake in stablecoin issuer Tether raises potential regulatory and compliance scrutiny",
+     "assets": [
+      "USDT"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126798384333721918",
+      "https://x.com/WuBlockchain/status/2126905158009270561"
+     ]
+    },
+    {
+     "category": "exchange",
+     "headline": "Galaxy Research questions Crypto.com reserve transparency over missing PoR updates",
+     "why": "Exchange has not updated proof-of-reserves since December 2022 amid user withdrawal delay concerns",
+     "assets": [
+      "BTC",
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2126929759942889474"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "US Senate committees set to vote on advancing four SEC and CFTC commissioner nominees",
+     "why": "Nomination advances will impact leadership and regulatory stance at key US financial agencies",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126813515830694023"
+     ]
+    },
+    {
+     "category": "macro",
+     "headline": "US long-term unemployment reaches 1.96 million in October, highest level since 2021",
+     "why": "Long-term jobless rate rose to 27.6% of unemployed Americans, signaling labor market softening",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2126911625894510743"
+     ]
+    }
+   ],
+   "exchangeUpdates": [],
+   "posts": [
+    "Morning Brief · Sun Nov 29\n\n$BTC 59,511 🔴 −0.2%\n$ETH 1,651 🔴 −0.2%\n$SOL 70.91 🔴 −0.2%\n$BNB 551.98 🟢 +0.2%\n$XRP 0.9330 🔴 −1.1%\n\nThread 🧵👇",
+    "2/11 ⚠️ IBS exploited on BNB Chain for $5.7M USDT following token minting attack\n\nWhy it matters: Protocol token dropped 100% after hacker minted 1B tokens and dumped them for USDT\nAssets: $USDT",
+    "3/11 🔗 World Liberty Financial sells ETH treasury to pay debt as USD1 briefly depegs to $0.94\n\nWhy it matters: WLFI lowered liquidation price by 70% to pay debt, while USD1 lost peg on $24.6M Dolomite withdrawals\nAssets: $WLFI, $ETH, $USD1",
+    "4/11 🏦 Russian VC Vitaly Bezrodnykh holds multibillion-dollar Tether stake, FT reports\n\nWhy it matters: Secret ownership stake in stablecoin issuer Tether raises potential regulatory and compliance scrutiny\nAssets: $USDT",
+    "5/11 🔄 Galaxy Research questions Crypto.com reserve transparency over missing PoR updates\n\nWhy it matters: Exchange has not updated proof-of-reserves since December 2022 amid user withdrawal delay concerns\nAssets: $BTC, $ETH",
+    "6/11 🏛️ US Senate committees set to vote on advancing four SEC and CFTC commissioner nominees\n\nWhy it matters: Nomination advances will impact leadership and regulatory stance at key US financial agencies",
+    "7/11 🌍 US long-term unemployment reaches 1.96 million in October, highest level since 2021\n\nWhy it matters: Long-term jobless rate rose to 27.6% of unemployed Americans, signaling labor market softening",
+    "8/11 📅 Calendar, next 7 days (UTC)\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%\n• Mon Nov 30, $XMR delisting on KuCoin\n• Mon Nov 30, Senate Ag Committee votes on CFTC commissioner nominees",
+    "9/11 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, 16:30 UTC — Senate Banking Committee votes on SEC commissioner nominees\n• Tue Dec 1, ChatT messaging app beta test launch on ICP cloud engines\n• Tue Dec 1, Moscow Exchange crypto trading launch with 22% VAT on USDT",
+    "10/11 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, $HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index\n• Wed Dec 2, $BTC Shariah-compliant spot ETF debut in Malaysia",
+    "11/11 📅 Calendar, next 7 days (UTC)\n• Thu Dec 3, $NVDA Jensen Huang testimony before U.S. Senate Banking Committee\n• Fri Dec 4, 13:30 UTC — US jobs report / NFP (Nov)\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-29-evening",
+   "at": "2026-11-29T21:32:27.366Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "World Liberty Financial WLFI plunges 63% in a week to $0.01616",
+     "why": "Heavy selloff in Trump-linked project signals deteriorating sentiment and high volatility in political tokens",
+     "assets": [
+      "WLFI"
+     ],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2127088614660358630",
+      "https://x.com/Cointelegraph/status/2127095089277108691"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "BNB Chain partners with South Korea's Woori Bank on cross-border stablecoin pilot",
+     "why": "Connects BNB Chain with Woori Bank's 25M+ retail users for real-world cross-border stablecoin settlement",
+     "assets": [
+      "BNB"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2127002250484523046"
+     ]
+    },
+    {
+     "category": "upgrade",
+     "headline": "Injective launches Veyra mainnet upgrade for institutional RWA infrastructure",
+     "why": "Expands real-world asset infrastructure on Injective and lays technical groundwork for CypherOS",
+     "assets": [
+      "INJ"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2127100471600906277"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "AI inference demand across crypto providers surges 7.5x to 226B daily tokens",
+     "why": "Highlights rapid expansion of decentralized compute networks and growing AI-crypto infrastructure demand",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2127047540348534938"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "Bitcoin trades at Coinbase discount versus Binance in 50 of past 57 weeks",
+     "why": "Persistent discount signals prolonged weakness in US institutional and retail spot demand",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2127017365032358005"
+     ]
+    },
+    {
+     "category": "regulation",
+     "headline": "Massachusetts legislation proposes complete ban on crypto ATMs by January 5",
+     "why": "Regulatory crackdown targets retail cash-to-crypto access points over fraud and scam concerns",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2127120507795656785"
+     ]
+    }
+   ],
+   "exchangeUpdates": [],
+   "posts": [
+    "Evening Brief · Sun Nov 29\n\n$BTC 59,768 🟢 +0.8%\n$ETH 1,650 🟢 +0.4%\n$SOL 71.16 🟢 +1.3%\n$BNB 552.73 🟢 +0.4%\n$XRP 0.9347 🔴 −0.1%\n\nThread 🧵👇",
+    "2/9 📊 Top-50 movers, 24h\n\n🟢 Up: $LIT +11.0% · $NIGHT +5.9% · $JUP +5.5%\n🔴 Down: $WLFI −6.1% · $XMR −4.1% · $VVV −3.4%\n\nBreadth: 28/49 green",
+    "3/9 📉 World Liberty Financial WLFI plunges 63% in a week to $0.01616\n\nWhy it matters: Heavy selloff in Trump-linked project signals deteriorating sentiment and high volatility in political tokens\nAssets: $WLFI",
+    "4/9 🏦 BNB Chain partners with South Korea's Woori Bank on cross-border stablecoin pilot\n\nWhy it matters: Connects BNB Chain with Woori Bank's 25M+ retail users for real-world cross-border stablecoin settlement\nAssets: $BNB",
+    "5/9 ⚙️ Injective launches Veyra mainnet upgrade for institutional RWA infrastructure\n\nWhy it matters: Expands real-world asset infrastructure on Injective and lays technical groundwork for CypherOS\nAssets: $INJ",
+    "6/9 🔗 AI inference demand across crypto providers surges 7.5x to 226B daily tokens\n\nWhy it matters: Highlights rapid expansion of decentralized compute networks and growing AI-crypto infrastructure demand",
+    "7/9 📉 Bitcoin trades at Coinbase discount versus Binance in 50 of past 57 weeks\n\nWhy it matters: Persistent discount signals prolonged weakness in US institutional and retail spot demand\nAssets: $BTC",
+    "8/9 🏛️ Massachusetts legislation proposes complete ban on crypto ATMs by January 5\n\nWhy it matters: Regulatory crackdown targets retail cash-to-crypto access points over fraud and scam concerns",
+    "9/9 📅 Tomorrow, Mon Nov 30 (UTC)\n• China cuts minimum stock margin requirement from 100% to 80%\n• $XMR delisting on KuCoin\n• Senate Ag Committee votes on CFTC commissioner nominees\n\nFollow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-30-morning",
+   "at": "2026-11-30T07:34:29.851Z",
+   "kind": "morning",
+   "news": [
+    {
+     "category": "outflows",
+     "headline": "US spot BTC ETFs record $1.64B weekly outflows while ETH ETFs lose $287M",
+     "why": "Extends ETF outflow streak to 5 weeks for BTC and 9 weeks for ETH, showing sustained institutional exit",
+     "assets": [
+      "BTC",
+      "ETH",
+      "SOL",
+      "XRP"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2127274484118044721",
+      "https://x.com/Cointelegraph/status/2127296752092840187"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "Crypto liquidations top $317M in 24 hours across 87,389 traders",
+     "why": "Triggers massive long and short wipes across major crypto assets during sharp price volatility",
+     "assets": [],
+     "sources": [
+      "https://x.com/Cointelegraph/status/2127160806521364536"
+     ]
+    },
+    {
+     "category": "upgrade",
+     "headline": "Ripple lending feature gains 85.7% validator support for XRPL activation",
+     "why": "Allows over $820M in native XRPL stablecoins to earn yield directly on-chain",
+     "assets": [
+      "XRP"
+     ],
+     "sources": [
+      "https://x.com/WatcherGuru/status/2127270721718034910",
+      "https://x.com/Cointelegraph/status/2127279823772848424"
+     ]
+    },
+    {
+     "category": "security",
+     "headline": "Latin American exchange Buda hit by breach exposing 190k users' data",
+     "why": "Highlights third-party accounting vendor risk while customer funds remain safe",
+     "assets": [],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2127247887482675650",
+      "https://x.com/Cointelegraph/status/2127270228555952235"
+     ]
+    },
+    {
+     "category": "macro",
+     "headline": "Bank of Japan Governor signals potential December rate hike",
+     "why": "Impending yen rate hikes risk unwinding global macro liquidity and carry trades",
+     "assets": [],
+     "sources": [
+      "https://x.com/DeItaone/status/2127161769558970497",
+      "https://x.com/Cointelegraph/status/2127274018315063603"
+     ]
+    },
+    {
+     "category": "onchain",
+     "headline": "Trump-backed WLFI drops over 50% as top holder losses hit $26.8M",
+     "why": "Reflects deep drawdown and liquidity issues across political crypto tokens",
+     "assets": [
+      "WLFI"
+     ],
+     "sources": [
+      "https://x.com/lookonchain/status/2127217928840085711",
+      "https://x.com/CoinDesk/status/2127285714802856120"
+     ]
+    }
+   ],
+   "exchangeUpdates": [],
+   "posts": [
+    "Morning Brief · Mon Nov 30\n\n$BTC 59,844 🟢 +0.5%\n$ETH 1,668 🟢 +1.0%\n$SOL 71.92 🟢 +1.4%\n$BNB 554.97 🟢 +0.5%\n$XRP 0.9449 🟢 +1.2%\n\nThread 🧵👇",
+    "2/13 📉 US spot BTC ETFs record $1.64B weekly outflows while ETH ETFs lose $287M\n\nWhy it matters: Extends ETF outflow streak to 5 weeks for BTC and 9 weeks for ETH, showing sustained institutional exit\nAssets: $BTC, $ETH, $SOL, $XRP",
+    "3/13 📉 Crypto liquidations top $317M in 24 hours across 87,389 traders\n\nWhy it matters: Triggers massive long and short wipes across major crypto assets during sharp price volatility",
+    "4/13 ⚙️ Ripple lending feature gains 85.7% validator support for XRPL activation\n\nWhy it matters: Allows over $820M in native XRPL stablecoins to earn yield directly on-chain\nAssets: $XRP",
+    "5/13 ⚠️ Latin American exchange Buda hit by breach exposing 190k users' data\n\nWhy it matters: Highlights third-party accounting vendor risk while customer funds remain safe",
+    "6/13 🌍 Bank of Japan Governor signals potential December rate hike\n\nWhy it matters: Impending yen rate hikes risk unwinding global macro liquidity and carry trades",
+    "7/13 🔗 Trump-backed WLFI drops over 50% as top holder losses hit $26.8M\n\nWhy it matters: Reflects deep drawdown and liquidity issues across political crypto tokens\nAssets: $WLFI",
+    "8/13 🔓 Token unlocks this week\n• Tue Dec 1, $SUI unlock: $8.5M in SUI tokens\n• Sun Dec 6, $HYPE unlock: $651M in HYPE tokens",
+    "9/13 📅 Calendar, next 7 days (UTC)\n• Mon Nov 30, China cuts minimum stock margin requirement from 100% to 80%\n• Mon Nov 30, $XMR delisting on KuCoin\n• Mon Nov 30, Senate Ag Committee votes on CFTC commissioner nominees",
+    "10/13 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, 07:20 UTC — Bybit CEO fireside chat at Blockchain Life 2026\n• Tue Dec 1, 16:30 UTC — Senate Banking Committee votes on SEC commissioner nominees\n• Tue Dec 1, ChatT messaging app beta test launch on ICP cloud engines",
+    "11/13 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, Moscow Exchange crypto trading launch with 22% VAT on USDT\n• Tue Dec 1, $HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index",
+    "12/13 📅 Calendar, next 7 days (UTC)\n• Tue Dec 1, US: ISM Manufacturing PMI and October JOLTS Job Openings data release\n• Tue Dec 1, Moscow Exchange: Planned launch of pilot for regulated crypto trading",
+    "13/13 Follow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  },
+  {
+   "slug": "2026-11-30-evening",
+   "at": "2026-11-30T21:35:36.532Z",
+   "kind": "evening",
+   "news": [
+    {
+     "category": "institutional",
+     "headline": "SpaceX and Tesla in merger talks combining 30,221 BTC worth $1.8B in treasury",
+     "why": "Creates one of the largest corporate Bitcoin balance sheets behind Strategy and Bitmine",
+     "assets": [
+      "BTC",
+      "TSLA"
+     ],
+     "sources": [
+      "https://x.com/CoinDesk/status/2127357728112750877",
+      "https://x.com/WuBlockchain/status/2127360894120423480",
+      "https://x.com/Cointelegraph/status/2127377256477499514"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "Strategy buys 1,195 BTC for $71.5M as total holdings reach 852,500 BTC",
+     "why": "Sustains corporate accumulation despite MSTR stock decline and MSCI index removal",
+     "assets": [
+      "BTC",
+      "MSTR"
+     ],
+     "sources": [
+      "https://x.com/DeItaone/status/2127387743915327647",
+      "https://x.com/WuBlockchain/status/2127388507446612277",
+      "https://x.com/CoinDesk/status/2127405141099733166"
+     ]
+    },
+    {
+     "category": "outflows",
+     "headline": "Spot Bitcoin ETFs log $5.78B monthly net outflows as BTC drops 23% in November",
+     "why": "Heavy institutional ETF redemptions pressure spot market near $59,000 support level",
+     "assets": [
+      "BTC"
+     ],
+     "sources": [
+      "https://x.com/Tokenomist_ai/status/2127357244413256006",
+      "https://x.com/lookonchain/status/2127394094213378371",
+      "https://x.com/WatcherGuru/status/2127446084087697597"
+     ]
+    },
+    {
+     "category": "institutional",
+     "headline": "BitMine acquires 7,640 ETH, increasing treasury holdings to 6.09M ETH",
+     "why": "Expands total holdings to 4.98% of circulating supply while generating $225M in annual staking revenue",
+     "assets": [
+      "ETH"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2127396188773388654",
+      "https://x.com/Cointelegraph/status/2127396913146188108"
+     ]
+    },
+    {
+     "category": "upgrade",
+     "headline": "Chainlink terminates CCIP support for 11 blockchains including Zora and Core",
+     "why": "Ends cross-chain messaging and token transfer infrastructure following usage review",
+     "assets": [
+      "LINK"
+     ],
+     "sources": [
+      "https://x.com/WuBlockchain/status/2127331135294484885",
+      "https://x.com/CoinDesk/status/2127386030835638338"
+     ]
+    }
+   ],
+   "exchangeUpdates": [
+    {
+     "exchange": "Binance",
+     "update": "Launches 1,000+ Hong Kong stocks, ETFs and HK bStocks with USDC trading on Dec 1"
+    },
+    {
+     "exchange": "Binance",
+     "update": "Lists TTWOB/USDT bStocks pair for 24/7 trading with 1:1 stock conversion"
+    },
+    {
+     "exchange": "Binance",
+     "update": "Increases Lite Loan borrowing limit from 1,000 USDT to 3,500 USDT"
+    },
+    {
+     "exchange": "Hyperliquid",
+     "update": "Adds Bitfinex spot oracle and adjusts perp pricing weights in next upgrade"
+    }
+   ],
+   "posts": [
+    "Evening Brief · Mon Nov 30\n\n$BTC 58,643 🔴 −1.7%\n$ETH 1,637 🔴 −0.7%\n$SOL 70.98 🔴 −0.1%\n$BNB 548.69 🔴 −0.7%\n$XRP 0.9307 🔴 −0.3%\n\nThread 🧵👇",
+    "2/13 📊 Top-50 movers, 24h\n\n🟢 Up: $BTW +18.7% · $JST +11.9% · $SKY +5.7%\n🔴 Down: $VVV −7.8% · $NIGHT −6.2% · $PIEVERSE −5.7%\n\nBreadth: 24/50 green",
+    "3/13 🏦 SpaceX and Tesla in merger talks combining 30,221 BTC worth $1.8B in treasury\n\nWhy it matters: Creates one of the largest corporate Bitcoin balance sheets behind Strategy and Bitmine\nAssets: $BTC, $TSLA",
+    "4/13 🏦 Strategy buys 1,195 BTC for $71.5M as total holdings reach 852,500 BTC\n\nWhy it matters: Sustains corporate accumulation despite MSTR stock decline and MSCI index removal\nAssets: $BTC, $MSTR",
+    "5/13 📉 Spot Bitcoin ETFs log $5.78B monthly net outflows as BTC drops 23% in November\n\nWhy it matters: Heavy institutional ETF redemptions pressure spot market near $59,000 support level\nAssets: $BTC",
+    "6/13 🏦 BitMine acquires 7,640 ETH, increasing treasury holdings to 6.09M ETH\n\nWhy it matters: Expands total holdings to 4.98% of circulating supply while generating $225M in annual staking revenue\nAssets: $ETH",
+    "7/13 ⚙️ Chainlink terminates CCIP support for 11 blockchains including Zora and Core\n\nWhy it matters: Ends cross-chain messaging and token transfer infrastructure following usage review\nAssets: $LINK",
+    "8/13 🔄 Exchange updates\n• Binance: Launches 1,000+ Hong Kong stocks, ETFs and HK bStocks with USDC trading on Dec 1\n• Binance: Lists TTWOB/USDT bStocks pair for 24/7 trading with 1:1 stock conversion",
+    "9/13 🔄 Exchange updates\n• Binance: Increases Lite Loan borrowing limit from 1,000 USDT to 3,500 USDT\n• Hyperliquid: Adds Bitfinex spot oracle and adjusts perp pricing weights in next upgrade",
+    "10/13 📅 Tomorrow, Tue Dec 1 (UTC)\n• 01:00 UTC — Binance launches HK stock, ETF and tokenized bStocks trading\n• 07:20 UTC — Bybit CEO fireside chat at Blockchain Life 2026\n• 16:30 UTC — Senate Banking Committee votes on SEC commissioner nominees",
+    "11/13 📅 Tomorrow, Tue Dec 1 (UTC)\n• ChatT messaging app beta test launch on ICP cloud engines\n• Moscow Exchange crypto trading launch with 22% VAT on USDT\n• $HYPE added to Franklin Crypto Index ETF and CF Institutional Digital Asset Index",
+    "12/13 📅 Tomorrow, Tue Dec 1 (UTC)\n• US: ISM Manufacturing PMI and October JOLTS Job Openings data release\n• $SUI unlock: $8.5M in SUI tokens\n• Russia Central Bank crypto freeze for non-residents takes effect",
+    "13/13 Follow @TickCadence for daily market briefs and the catalyst calendar."
+   ]
+  }
+ ]
+}

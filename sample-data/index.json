@@ -1,0 +1,10 @@
+{
+ "schemaVersion": 1,
+ "generatedAt": "2026-12-12T07:32:53.408Z",
+ "calendar": "calendar.json",
+ "tokens": "tokens.json",
+ "briefMonths": [
+  "2026-11",
+  "2026-12"
+ ]
+}

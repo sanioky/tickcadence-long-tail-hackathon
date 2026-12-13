@@ -1,0 +1,5 @@
+# Cloudflare Pages response headers (https://developers.cloudflare.com/pages/configuration/headers/).
+# Per-event social cards (src/app/events/[slug]/opengraph-image.tsx) are exported without a file extension.
+/events/:slug/opengraph-image
+  Content-Type: image/png
+  Cache-Control: public, max-age=3600

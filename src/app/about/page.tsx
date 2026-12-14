@@ -2,7 +2,8 @@
 // Written for readers and for search / AI systems that need to judge the source: facts only, no marketing.
 import type { Metadata } from "next";
 import Link from "next/link";
-import { CoinGeckoLink, ExternalLink } from "@/components/ExternalLink";
+import { DataCredit } from "@/components/DataCredit";
+import { ExternalLink } from "@/components/ExternalLink";
 import { PageTitle, SectionHeading } from "@/components/Headings";
 import { JsonLd } from "@/components/JsonLd";
 import { BackLink } from "@/components/PageNav";
@@ -68,9 +69,10 @@ export default function AboutPage() {
         <SectionHeading id="sources">Where the data comes from</SectionHeading>
         <ul className="mt-2 space-y-2 leading-relaxed text-fg-2">
           <li>
-            <strong className="font-medium text-fg">Prices and market data</strong> (price, market cap, FDV, circulating supply, 24h volume) come from the{" "}
-            <CoinGeckoLink /> API. DEX liquidity comes from CoinGecko&apos;s on-chain
+            <strong className="font-medium text-fg">Prices and market data</strong> (price, market cap, FDV, circulating supply, 24h volume) come from the
+            CoinGecko API. DEX liquidity comes from CoinGecko&apos;s on-chain
             (GeckoTerminal) data.
+            <DataCredit variant="both" className="mt-2" />
           </li>
           <li>
             <strong className="font-medium text-fg">Unlock schedules</strong> are compiled by hand from primary sources: project documentation, official

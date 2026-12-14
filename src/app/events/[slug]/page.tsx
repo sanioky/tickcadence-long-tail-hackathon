@@ -7,7 +7,8 @@ import { notFound } from "next/navigation";
 import { EventBadges, Tickers } from "@/components/Badges";
 import { CardList } from "@/components/CardList";
 import { EventDayList } from "@/components/EventRow";
-import { CoinGeckoLink, ExternalLink } from "@/components/ExternalLink";
+import { ExternalLink } from "@/components/ExternalLink";
+import { DataCredit } from "@/components/DataCredit";
 import { type Fact, FactTable } from "@/components/FactTable";
 import { PageTitle, SectionHeading } from "@/components/Headings";
 import { EventDate } from "@/components/LocalTime";
@@ -429,6 +430,7 @@ async function EventPage({ slug }: { slug: string }) {
       )}
 
       <FactTable className="mt-5" rows={rows} />
+      {unlock && <DataCredit variant="both" className="mt-3" />}
 
       {e.breakdown && e.breakdown.length > 0 && (
         <section className="mt-8">
@@ -464,9 +466,10 @@ async function EventPage({ slug }: { slug: string }) {
             refPrice={chart.refPrice}
             ticker={e.tickers[0]}
           />
-          <p className="mt-2 text-xs text-muted">
-            USD price, 4-hour steps, times in UTC. Powered by <CoinGeckoLink />.
-          </p>
+          <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted">
+            <span>USD price, 4-hour steps, times in UTC.</span>
+            <DataCredit variant="price" />
+          </div>
         </section>
       )}
 
@@ -539,10 +542,10 @@ async function EventPage({ slug }: { slug: string }) {
               ] as Fact[]
             ).filter(([, v]) => v !== null)}
           />
-          <p className="mt-2 text-xs text-muted">
-            Updated {fmtAsOf(unlock.coin.fetchedAt)}. Powered by{" "}
-            <CoinGeckoLink />.
-          </p>
+          <div className="mt-2 flex flex-wrap items-center gap-x-4 gap-y-2 text-xs text-muted">
+            <span>Updated {fmtAsOf(unlock.coin.fetchedAt)}.</span>
+            <DataCredit />
+          </div>
         </section>
       )}
 

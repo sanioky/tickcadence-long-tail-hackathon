@@ -6,7 +6,7 @@
 import { useState } from "react";
 import { fmtDay, IMPACT_LABEL, ymdParts } from "@/lib/format";
 import { dayTotal, type PressureDay } from "@/lib/screener";
-import { CoinGeckoLink } from "./ExternalLink";
+import { DataCredit } from "./DataCredit";
 import { fmtUsd } from "@/lib/unlock";
 
 const MON = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
@@ -129,9 +129,8 @@ export function UnlockPressureChart({ days }: { days: PressureDay[] }) {
             </li>
           ))}
         </ul>
-        <p className="text-muted">
-          Total value of the tokens unlocking each day, at current prices. Powered by <CoinGeckoLink />.
-        </p>
+        <p className="text-muted">Total value of the tokens unlocking each day, at current prices.</p>
+        <DataCredit className="mt-2" />
       </figcaption>
     </figure>
   );

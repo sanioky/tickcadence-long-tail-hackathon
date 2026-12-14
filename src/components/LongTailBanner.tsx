@@ -1,13 +1,13 @@
 // Home block: unlocks of tokens outside the top 100 by market cap, ranked by the share of circulating supply they add.
 // Build-time data (CoinGecko market data of this build + hand-compiled unlock schedules). Each item links to its event page.
 import Link from "next/link";
-import { CoinGeckoLink } from "./ExternalLink";
+import { DataCredit } from "./DataCredit";
 import { CARD_GLOW } from "./card-styles";
 import { fmtDay, ymdParts } from "@/lib/format";
 import type { LongTailItem } from "@/lib/screener";
 import { fmtPct, fmtUsd } from "@/lib/unlock";
 
-/** `spotlight`: temporary highlight (top of the home page, accent border + hackathon pill), see SPOTLIGHT_UNTIL in app/page.tsx. */
+/** `spotlight`: temporary highlight (top of the home page, accent border), see SPOTLIGHT_UNTIL in app/page.tsx. */
 export function LongTailBanner({
   items,
   solanaItems = [],
@@ -34,11 +34,6 @@ export function LongTailBanner({
         >
           Long-tail unlock pressure, next {days} days
         </h2>
-        {spotlight && (
-          <span className="rounded-full border border-accent/60 px-2 py-0.5 text-xs leading-4 font-medium whitespace-nowrap text-accent">
-            CoinGecko Long Tail hackathon
-          </span>
-        )}
       </div>
       <p className="mt-1 text-sm text-fg-2">
         Ranked by the share of circulating supply each unlock adds, largest
@@ -68,12 +63,7 @@ export function LongTailBanner({
           </div>
         </div>
       )}
-      {spotlight && (
-        <p className="mt-3 text-xs text-muted">
-          Built for the CoinGecko API Long Tail hackathon on Solana. Market data
-          by <CoinGeckoLink />.
-        </p>
-      )}
+      <DataCredit className="mt-3" />
     </section>
   );
 }

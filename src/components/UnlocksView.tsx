@@ -1,4 +1,5 @@
 // Body of the /unlocks pages (all networks and one network): daily value chart + screener table.
+import { DataCredit } from "@/components/DataCredit";
 import { SectionHeading } from "@/components/Headings";
 import { UnlockPressureChart } from "@/components/UnlockPressureChart";
 import { UnlocksScreener } from "@/components/UnlocksScreener";
@@ -17,6 +18,7 @@ export function UnlocksView({ rows, today, hideNetwork, empty }: { rows: UnlockR
       <section className="mt-8" aria-labelledby="all">
         <SectionHeading id="all">All upcoming unlocks</SectionHeading>
         <UnlocksScreener rows={rows} hideNetwork={hideNetwork} />
+        <DataCredit variant="both" className="mt-3" />
       </section>
     </>
   );

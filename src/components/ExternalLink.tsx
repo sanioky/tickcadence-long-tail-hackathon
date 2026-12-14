@@ -18,12 +18,3 @@ export function ExternalLink({
     </a>
   );
 }
-
-/** "CoinGecko" credit link, required wherever CoinGecko data is shown. */
-export function CoinGeckoLink() {
-  return (
-    <ExternalLink href="https://www.coingecko.com/" className="text-accent underline">
-      CoinGecko
-    </ExternalLink>
-  );
-}

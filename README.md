@@ -15,6 +15,17 @@ Submission for the CoinGecko API **Long Tail** hackathon (Superteam Earn).
 - **Event pages** with a price chart 30 days before and after each unlock, market data table and, for macro releases, the release time in UTC, ET and your time zone.
 - **Macro pages** (`/macro/fomc`, `/cpi`, `/nfp`) and daily market briefs.
 
+## What is new since 1 Dec
+
+TickCadence existed before the hackathon as a catalyst calendar (macro releases FOMC / CPI / NFP, daily briefs, price ticker, SEO). Everything below was built from 1 Dec 2026 and is the hackathon entry:
+
+- **CoinGecko market data at build time** (3 Dec): every unlock is priced from live `/coins/markets` data (price, supply, volume, market cap rank), not from stored numbers.
+- **Unlock data model** (2-4 Dec): unlock schedules in `unlocks.json` and token facts in `tokens.json`, a 30 day price chart around each unlock, pre-unlock price and move for past unlocks.
+- **On-chain data** (8-9 Dec): DEX liquidity of each unlock token from the CoinGecko on-chain API, networks and contract addresses from asset platforms, unlock size as a share of circulating supply, daily volume and DEX liquidity, and a High / Medium / Low impact label.
+- **Unlock screener** (8 Dec): `/unlocks` with a daily unlock value chart, network filter, text search and sorting.
+- **Network pages** (9 Dec): `/unlocks/[network]`, including `/unlocks/solana`, and the unlock leader banner on the home page.
+- **Long-tail unlock pressure** (12 Dec): the home page block ranking tokens outside the top 100 by share of circulating supply added, with a separate Solana row.
+
 ## Screenshots
 
 ![Long-tail unlock pressure on the home page, with a Solana row](docs/screenshots/long-tail-unlock-pressure.png)

@@ -1,13 +1,13 @@
 // Where build-time data comes from. Shared by src/lib/data.ts and scripts/fetch-data.ts.
 //  - GITHUB_TOKEN set (CI): scripts/fetch-data.ts downloads export/ into .data/export before `next build`.
-//  - otherwise: DATA_DIR, set DATA_DIR (local checkout of x_parser).
+//  - otherwise: DATA_DIR, set DATA_DIR (a folder with export/ files, e.g. sample-data).
 import { existsSync } from "node:fs";
 import path from "node:path";
 
 export const FETCHED_DIR = path.join(process.cwd(), ".data", "export");
 /** CoinGecko market data for the tokens in export/tokens.json, written by scripts/fetch-market.ts (optional). */
 export const MARKET_FILE = path.join(process.cwd(), ".data", "market.json");
-const DEFAULT_LOCAL_DIR = path.join(process.cwd(), "..", "x_parser", "export");
+const DEFAULT_LOCAL_DIR = path.join(process.cwd(), "sample-data");
 
 export function resolveDataDir(): string {
   if (process.env.GITHUB_TOKEN) {

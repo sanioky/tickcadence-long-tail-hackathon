@@ -1,7 +1,7 @@
 // Unlock facts for event pages, the calendar row and the social card. Pure (no data access): callers pass the
 // market data of this build (src/lib/data.ts getCoinMarket). Unlocks on the site are the owner's hand-checked entries
-// (x_parser data/unlocks.json). Export `usdM` / `supplyPct` are not shown: `usdM` is the value on the day the entry was
-// added (x_parser uses it for impact); the site shows the value at the build price instead.
+// (pipeline data/unlocks.json). Export `usdM` / `supplyPct` are not shown: `usdM` is the value on the day the entry was
+// added (data pipeline uses it for impact); the site shows the value at the build price instead.
 import { eventEnd, fmtDay, ymdParts } from "./format";
 import type { CalEvent, CoinMarket, Token } from "./schema";
 

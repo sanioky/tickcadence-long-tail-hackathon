@@ -1,4 +1,4 @@
-// Build-time data access. Reads x_parser export/ once per build worker (module-level cache) and validates it.
+// Build-time data access. Reads data pipeline export/ once per build worker (module-level cache) and validates it.
 // Any invalid file throws, which fails `next build`; production keeps the last good deploy.
 import "server-only";
 import { readFile } from "node:fs/promises";

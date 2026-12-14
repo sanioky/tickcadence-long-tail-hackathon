@@ -1,7 +1,7 @@
 import { Fragment, type ReactNode } from "react";
 
 /**
- * Owner text from x_parser (event `description`): plain text plus only `<br>` and `<strong>`. Built as React nodes
+ * Owner text from data pipeline (event `description`): plain text plus only `<br>` and `<strong>`. Built as React nodes
  * (never dangerouslySetInnerHTML): any other markup is shown as literal text, so nothing else can reach the page.
  */
 export function RichText({ text }: { text: string }) {

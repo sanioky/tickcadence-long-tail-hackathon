@@ -1,6 +1,6 @@
-// Zod schemas for x_parser export/ (schemaVersion 1). Single source of truth for data types on the site.
-// Unknown keys are stripped, so additive changes in x_parser don't break the build.
-// A breaking change in x_parser bumps schemaVersion, and the literal below makes the build fail until the site is updated.
+// Zod schemas for data pipeline export/ (schemaVersion 1). Single source of truth for data types on the site.
+// Unknown keys are stripped, so additive changes in data pipeline don't break the build.
+// A breaking change in data pipeline bumps schemaVersion, and the literal below makes the build fail until the site is updated.
 import { z } from "zod";
 
 export const SCHEMA_VERSION = 1;
@@ -63,7 +63,7 @@ export const TokenSchema = z.object({
     .optional(),
 });
 
-/** export/tokens.json: owner-checked tokens of x_parser data/tokens.json. */
+/** export/tokens.json: owner-checked tokens of pipeline data/tokens.json. */
 export const TokensSchema = z.object({
   schemaVersion: z.literal(SCHEMA_VERSION),
   generatedAt: z.iso.datetime(),
@@ -85,7 +85,7 @@ export const EventSchema = z.object({
   amount: z.string().optional(),
   usdM: z.number().nonnegative().optional(),
   supplyPct: z.number().nonnegative().optional(),
-  // Unlocks (owner data in x_parser data/unlocks.json, added 2026-12-02)
+  // Unlocks (owner data in pipeline data/unlocks.json, added 2026-12-02)
   tokens: amount.optional(), // token count
   tokensExact: z.boolean().optional(), // false = estimate: show "~"
   coingeckoId: z.string().min(1).optional(), // owner-checked tokens only
@@ -161,7 +161,7 @@ export const PriceSeriesSchema = z.object({
 });
 export type PriceSeries = z.infer<typeof PriceSeriesSchema>;
 
-// Build-time market data (scripts/fetch-market.ts → .data/market.json), not part of the x_parser export.
+// Build-time market data (scripts/fetch-market.ts → .data/market.json), not part of the data pipeline export.
 // CoinGecko returns null for unknown values, so every number is nullable.
 const num = z.number().nullable();
 export const CoinMarketSchema = z.object({

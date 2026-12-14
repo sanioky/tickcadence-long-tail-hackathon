@@ -1,4 +1,4 @@
-// CI step (runs as `prebuild`): download x_parser export/ via GitHub API into .data/export and validate it.
+// CI step (runs as `prebuild`): download the data pipeline export/ via GitHub API into .data/export and validate it.
 // Without GITHUB_TOKEN it does nothing: local builds read DATA_DIR (set DATA_DIR).
 // Runs on Node 24 with native TypeScript type stripping (see .nvmrc).
 import { mkdir, rm, writeFile } from "node:fs/promises";
@@ -6,7 +6,8 @@ import path from "node:path";
 import { BriefMonthSchema, CalendarSchema, IndexSchema, PriceSeriesSchema, TokensSchema, parseOrThrow } from "../src/lib/schema.ts";
 import { FETCHED_DIR } from "../src/lib/source.ts";
 
-const REPO = "sanioky/x_parser";
+// Repository of the data pipeline (private). Set DATA_REPO as "owner/name"; not used in the public demo (use DATA_DIR=sample-data).
+const REPO = process.env.DATA_REPO ?? "";
 const token = process.env.GITHUB_TOKEN;
 
 async function fetchJson(rel: string): Promise<unknown> {

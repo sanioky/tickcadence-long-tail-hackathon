@@ -1,5 +1,5 @@
 // US macro releases (/macro pages): which calendar events belong to which series + static reference text.
-// Dates come from x_parser data/macro_calendar.json (official schedules, type "macro", verified). Server-only text
+// Dates come from pipeline data/macro_calendar.json (official schedules, type "macro", verified). Server-only text
 // (ET times are formatted with Intl at build time: these pages have no client-side date rendering except <LocalTime>/<Countdown>).
 import { getEvents } from "./data";
 import { eventInstant, fmtDay, ymdParts } from "./format";
